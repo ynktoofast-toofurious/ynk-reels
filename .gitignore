@@ -1,0 +1,10 @@
+node_modules/
+out/
+models/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# Keep raw voice samples out of git
+voice_samples/
