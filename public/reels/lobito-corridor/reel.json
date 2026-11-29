@@ -1,0 +1,144 @@
+{
+  "id": "lobito-corridor",
+  "article": {
+    "title": "The Lobito Corridor: From Mineral Exports to Economic Transformation",
+    "url": "https://ynk-techusa.com/latest/the-lobito-corridor-from-mineral-exports-to-economic-transformation",
+    "type": "study",
+    "date": "2026-11-24"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "narration": "A railway from 1931 could reshape how Congo's copper reaches the world. But is the Lobito Corridor real transformation, or just faster exports?",
+      "kicker": "The Lobito Corridor",
+      "title": "Real transformation, or just faster exports?",
+      "highlight": "faster exports?",
+      "icon": "icon_rail_freight_primary",
+      "source": ""
+    },
+    {
+      "id": "history",
+      "type": "timeline",
+      "narration": "The Benguela Railway first linked the Atlantic to the Copperbelt in 1931. Cargo peaked in 1973, then Angola's civil war wrecked the line. A new freight concession started in 2024.",
+      "title": "Not a new railway",
+      "steps": [
+        {
+          "label": "1931",
+          "text": "Benguela Railway completed"
+        },
+        {
+          "label": "1973",
+          "text": "Cargo peaks near 3.3 Mt"
+        },
+        {
+          "label": "1975-2002",
+          "text": "Civil war damages the line"
+        },
+        {
+          "label": "2024",
+          "text": "Freight concession begins"
+        }
+      ],
+      "evidence": "observed",
+      "source": "EITI Lobito Corridor Report 2026 [1]"
+    },
+    {
+      "id": "freight",
+      "type": "bars",
+      "narration": "Since then, freight jumped from 96,000 tonnes to 265,000. The operator forecasts 400,000 this year. That's still under 9 percent of the target.",
+      "title": "Freight on the Angolan line",
+      "unit": "thousand tonnes",
+      "bars": [
+        {
+          "label": "2024",
+          "value": 96,
+          "display": "96k",
+          "status": "observed"
+        },
+        {
+          "label": "2025",
+          "value": 265,
+          "display": "265k",
+          "status": "observed"
+        },
+        {
+          "label": "2026*",
+          "value": 400,
+          "display": "400k",
+          "status": "projected"
+        }
+      ],
+      "note": "*Operator forecast = 8.7% of the 4.6 Mt capacity target",
+      "source": "DFC; Lusa [2][3]"
+    },
+    {
+      "id": "money",
+      "type": "compare",
+      "narration": "The bigger gap is money. Total investment is estimated at 6 to 8 billion dollars. Committed financing for the Angolan line? 753 million.",
+      "title": "Ambition vs. committed money",
+      "left": {
+        "value": "$6-8B",
+        "label": "Estimated total investment",
+        "status": "scenario"
+      },
+      "right": {
+        "value": "$753M",
+        "label": "DFC + DBSA financing for Angola",
+        "status": "committed"
+      },
+      "source": "EITI 2026; DFC [1][2]"
+    },
+    {
+      "id": "economy",
+      "type": "stat",
+      "narration": "Minerals make up about 95 percent of Congo's exports. But it already refines a lot. Refined copper output rose 18 percent in 2024.",
+      "value": "95%",
+      "label": "of DRC exports are minerals",
+      "secondary": {
+        "value": "+18%",
+        "label": "refined copper output, 2024 (2.56 Mt)"
+      },
+      "icon": "icon_mineral_ore_primary",
+      "evidence": "observed",
+      "source": "USGS, Congo (Kinshasa) 2024 [4]"
+    },
+    {
+      "id": "value",
+      "type": "points",
+      "narration": "So cheaper freight alone won't build factories. The real test is local value: processing, logistics jobs, cold chains, power, and skills.",
+      "title": "What turns a railway into development",
+      "items": [
+        {
+          "icon": "icon_factory_primary",
+          "text": "Copper processing & fabrication"
+        },
+        {
+          "icon": "icon_route_corridor_primary",
+          "text": "Warehousing, repair & logistics jobs"
+        },
+        {
+          "icon": "icon_shopping_cart_primary",
+          "text": "Farm aggregation & cold chains"
+        },
+        {
+          "icon": "icon_lightbulb_primary",
+          "text": "Reliable electricity"
+        },
+        {
+          "icon": "icon_users_primary",
+          "text": "Vocational skills"
+        }
+      ],
+      "source": "YNK Tech analysis"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full study on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full study",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

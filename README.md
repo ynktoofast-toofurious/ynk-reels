@@ -1,0 +1,146 @@
+# YNK Reels
+
+Turn a **ynk-techusa.com article** plus **your voiceover** into a branded 9:16 reel (about 60 seconds) for Instagram, TikTok and YouTube Shorts.
+
+```
+article URL ──► 1. fetch ──► 2. script (Claude) ──► 3. voice (Chatterbox on Colab, or record it)
+                                                        │
+                    out/<reel>.mp4 ◄── 5. render (Remotion) ◄── 4. captions (Whisper)
+```
+
+Everything visual comes from the YNK brand kit (`public/brand/`, copied from `YNK_Reel_Assets`): navy grid background, cyan glows, logo lockup, icons, evidence tags (Observed / Projected / Committed / Scenario), Montserrat headings and Inter body text, 12px corners. Scene types: **hook, stat, bars, compare, timeline, points, cta**. Charts and timelines animate on the exact word you say each number.
+
+A finished example is included: `public/reels/lobito-corridor/` (from the study *The Lobito Corridor: From Mineral Exports to Economic Transformation*). It uses a **placeholder AI voice** until you record yours.
+
+---
+
+## One-time setup on Windows
+
+Open **PowerShell** and install these (accept the defaults):
+
+```powershell
+winget install OpenJS.NodeJS.LTS
+winget install Python.Python.3.12
+winget install Gyan.FFmpeg      # handy for converting audio (Remotion bundles its own copy)
+winget install Git.Git
+```
+
+Close and reopen PowerShell (or VS Code), then check:
+
+```powershell
+node -v      # v20 or newer
+python --version
+ffmpeg -version
+```
+
+Get the project and install its packages:
+
+```powershell
+cd $HOME\Documents
+git clone https://github.com/ynktoofast-toofurious/ynk-reels.git
+cd ynk-reels
+npm install
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r pipeline\requirements.txt
+```
+
+> If PowerShell says scripts are disabled when you activate the venv, run once:
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
+
+Remotion downloads its own headless Chrome the first time you render or open the studio (about 100 MB).
+
+**See the example right away:**
+
+```powershell
+npm run studio                       # live preview in the browser, scrub the timeline
+npm run render -- lobito-corridor    # writes out\lobito-corridor.mp4
+```
+
+On an i7 laptop with 16 GB RAM a 70-second reel takes roughly 5 to 10 minutes. Add `--concurrency=4` to use all cores, or `--concurrency=2` if the laptop gets hot.
+
+---
+
+## Making a new reel
+
+Each reel lives in its own folder, `public/reels/<reel-id>/`. Pick a short id like `glp1-budget`. Activate the venv first in each new terminal: `.\.venv\Scripts\Activate.ps1`.
+
+### 1. Fetch the article
+
+```powershell
+python pipeline\fetch_article.py https://ynk-techusa.com/latest/the-glp-1-budget-equation --reel glp1-budget
+```
+
+Writes `article.json`. (The site is a React app, so this reads the article's published JSON at `/intelligence/articles/<slug>/en.json`. With a clone of the site repo you can add `--local path\to\YNK-TECHUSA` instead.)
+
+### 2. Write the script with Claude
+
+```powershell
+$env:ANTHROPIC_API_KEY = "sk-ant-..."     # from console.anthropic.com
+python pipeline\write_script.py --reel glp1-budget --seconds 60
+```
+
+Writes `reel.json`: 5 to 7 scenes, each with the **narration** you will say and the **on-screen** numbers, labels, icons and evidence tags. It prints the narration so you can read it over.
+
+**Always review `reel.json`** before recording. Check every number against the article, shorten anything that sounds stiff, and change icons if you like (icon names are the files in `public/brand/icons/`).
+
+No API key? Paste `article.json` into a Claude chat, ask for a reel script in the same format as `public/reels/lobito-corridor/reel.json`, and save the answer as `reel.json`.
+
+### 3. Voiceover
+
+Pick one:
+
+- **Your cloned voice (recommended):** open `colab/chatterbox_narration.ipynb` in Google Colab (File > Upload notebook), set the runtime to T4 GPU, upload a 10 to 30 second sample of your voice and `reel.json`, and download `narration.wav`.
+- **Record it yourself:** read the narration from `reel.json` in one take (phone or USB mic, quiet room), export as WAV or MP3. Ad-libs are fine; the captions follow what you actually say.
+- **Quick preview voice** (not you, just to check timing and visuals): `python pipeline\placeholder_tts.py --reel glp1-budget`
+- **ElevenLabs** (paid fallback): generate the narration there with your voice clone and download it.
+
+Save it as `public/reels/<reel-id>/narration.wav` (`.mp3` and `.m4a` also work).
+
+### 4. Captions and scene timing
+
+```powershell
+python pipeline\align_captions.py --reel glp1-budget
+```
+
+Runs Whisper (small model, CPU, about 1 to 3 minutes; the first run downloads ~500 MB) to get a time for every word, matches the words to your script so captions keep your spelling, and works out when each scene starts. Writes `captions.json`. Use `--model base` for a faster, rougher pass.
+
+### 5. Render
+
+```powershell
+npm run studio                    # preview and scrub
+npm run render -- glp1-budget     # out\glp1-budget.mp4 (1080x1920, 30 fps, H.264)
+```
+
+Options: `--no-captions` hides the burned-in captions. Drop a `music.mp3` in the reel folder for quiet background music (volume 12%, change `musicVolume` in the studio's props panel).
+
+---
+
+## Project layout
+
+```
+pipeline/
+  fetch_article.py     1. article URL -> article.json
+  write_script.py      2. article.json -> reel.json (Claude API, structured output)
+  placeholder_tts.py   3. optional preview voice (Kokoro, offline)
+  align_captions.py    4. narration + reel.json -> captions.json (faster-whisper)
+colab/
+  chatterbox_narration.ipynb   3. your cloned voice on a free Colab GPU
+src/
+  Root.tsx             composition: 1080x1920, 30 fps, length = narration length
+  Reel.tsx             background, header, scenes, captions, audio
+  scenes/              one component per scene type
+  components/          captions, evidence tags, header, background, source line
+  brand.ts             colours, fonts, easing, safe zone from brand_tokens.json
+public/
+  brand/               icons, logos, backgrounds and overlays from YNK_Reel_Assets
+  reels/<reel-id>/     article.json, reel.json, narration.wav, captions.json
+scripts/render.mjs     npm run render -- <reel-id>
+```
+
+## Tips
+
+- Keep narration to about 150 to 165 words for a 60-second reel.
+- Text stays inside the platform safe zone (220 px from the top, 380 px from the bottom), so likes, comments and the caption bar never cover it.
+- Bar and stat animations trigger when you say the number, so say numbers that appear on screen ("265,000" on screen, "265,000" spoken).
+- To restyle, edit `src/brand.ts` and the scene components; Remotion Studio hot-reloads as you save.
