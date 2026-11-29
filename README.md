@@ -112,7 +112,29 @@ npm run studio                    # preview and scrub
 npm run render -- glp1-budget     # out\glp1-budget.mp4 (1080x1920, 30 fps, H.264)
 ```
 
-Options: `--no-captions` hides the burned-in captions. Drop a `music.mp3` in the reel folder for quiet background music (volume 12%, change `musicVolume` in the studio's props panel).
+Every finished reel is also **saved to Google Drive** in `YNK_Reel_Assets/06_Completed_Reels`, named `<article-date>_<reel-id>.mp4` (re-renders get `_v2`, `_v3`, so nothing is overwritten). See [Saving to Google Drive](#saving-to-google-drive).
+
+Options: `--no-captions` hides the burned-in captions, `--no-drive` skips the Drive copy. Drop a `music.mp3` in the reel folder for quiet background music (volume 12%, change `musicVolume` in the studio's props panel).
+
+---
+
+## Saving to Google Drive
+
+Finished reels go to the **06_Completed_Reels** folder inside `YNK_Reel_Assets` in Google Drive ([open folder](https://drive.google.com/drive/folders/1vCPRI8xu2Ra2KjXqY9_Jc0A5ySnQmatd)). The render script copies the MP4 into your Drive folder on disk, and Google Drive for desktop uploads it. That handles big video files and needs no API keys.
+
+One-time setup:
+
+1. Install Google Drive for desktop: `winget install Google.GoogleDrive`
+2. Sign in with the Google account that owns `YNK_Reel_Assets`.
+3. Check the folder exists at `G:\My Drive\YNK_Reel_Assets\06_Completed_Reels` (open File Explorer and look for "Google Drive (G:)").
+
+If Drive uses another letter or path, tell the script once (PowerShell, then reopen the terminal):
+
+```powershell
+setx YNK_COMPLETED_REELS_DIR "D:\My Drive\YNK_Reel_Assets\06_Completed_Reels"
+```
+
+If the folder isn't found, the render still finishes and prints a note. The video stays in `out\`.
 
 ---
 

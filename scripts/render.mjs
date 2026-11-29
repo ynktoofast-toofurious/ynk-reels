@@ -1,10 +1,18 @@
 // Render a reel to out/<reel-id>.mp4
 //   npm run render -- lobito-corridor
 //   npm run render -- lobito-corridor --no-captions
+//   npm run render -- lobito-corridor --no-drive     (don't copy to Google Drive)
 // Extra flags after the reel id are passed to `remotion render` (e.g. --concurrency=2).
 import { spawnSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { copyFileSync, existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+
+// Finished reels are copied here: the 06_Completed_Reels folder in Google Drive, synced by
+// Google Drive for desktop. Override with the YNK_COMPLETED_REELS_DIR environment variable.
+const DEFAULT_DRIVE_DIRS = [
+  "G:\\My Drive\\YNK_Reel_Assets\\06_Completed_Reels",
+  "H:\\My Drive\\YNK_Reel_Assets\\06_Completed_Reels",
+];
 
 const [reelId, ...rest] = process.argv.slice(2);
 if (!reelId) {
@@ -21,9 +29,27 @@ for (const f of ["reel.json", "captions.json"]) {
 const props = { reelId, showCaptions: !rest.includes("--no-captions") };
 const music = ["music.mp3", "music.m4a", "music.wav"].find((m) => existsSync(join(folder, m)));
 if (music) props.music = `reels/${reelId}/${music}`;
-const flags = rest.filter((f) => f !== "--no-captions");
+const skipDrive = rest.includes("--no-drive");
+const flags = rest.filter((f) => f !== "--no-captions" && f !== "--no-drive");
 
 const args = ["remotion", "render", "src/index.ts", "Reel", join("out", `${reelId}.mp4`), `--props=${JSON.stringify(props)}`, ...flags];
 console.log(`Rendering ${reelId}${music ? ` with ${music}` : ""}...`);
 const r = spawnSync("npx", args, { stdio: "inherit", shell: process.platform === "win32" });
-process.exit(r.status ?? 1);
+if (r.status !== 0) process.exit(r.status ?? 1);
+
+// Save the finished reel to Google Drive (Completed Reels).
+if (!skipDrive) {
+  const driveDir = process.env.YNK_COMPLETED_REELS_DIR || DEFAULT_DRIVE_DIRS.find((d) => existsSync(d));
+  if (!driveDir || !existsSync(driveDir)) {
+    console.warn(
+      "\nNot copied to Google Drive: Completed Reels folder not found." +
+        "\nInstall Google Drive for desktop, or set YNK_COMPLETED_REELS_DIR (see README, 'Saving to Google Drive').",
+    );
+  } else {
+    const date = JSON.parse(readFileSync(join(folder, "reel.json"), "utf8")).article?.date || new Date().toISOString().slice(0, 10);
+    let name = `${date}_${reelId}.mp4`;
+    for (let v = 2; existsSync(join(driveDir, name)); v++) name = `${date}_${reelId}_v${v}.mp4`;
+    copyFileSync(join("out", `${reelId}.mp4`), join(driveDir, name));
+    console.log(`\nSaved to Google Drive: ${join(driveDir, name)}`);
+  }
+}
