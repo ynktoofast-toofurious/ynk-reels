@@ -1,0 +1,6 @@
+# Core pipeline. Python 3.11 recommended (3.12 also fine without Chatterbox).
+requests>=2.31
+beautifulsoup4>=4.12
+anthropic>=2.0           # write_script.py (needs ANTHROPIC_API_KEY)
+faster-whisper>=1.1      # align_captions.py (Whisper on CPU)
+soundfile>=0.12

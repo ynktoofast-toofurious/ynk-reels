@@ -1,0 +1,150 @@
+# Make a reel entirely in the cloud: article link -> script (Claude) -> your cloned voice (Chatterbox)
+# -> captions (Whisper) -> render (Remotion) -> Google Drive "06_Completed_Reels".
+# Start it from GitHub: Actions > Make reel > Run workflow. Setup: see README, "Run it in the cloud".
+name: Make reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      article_url:
+        description: "Article link (https://ynk-techusa.com/latest/...)"
+        required: true
+      voice:
+        description: "Voice"
+        type: choice
+        options: [my-voice, placeholder]
+        default: my-voice
+      seconds:
+        description: "Target length in seconds"
+        default: "60"
+      reel_id:
+        description: "Short name for the reel (optional, made from the link if empty)"
+        required: false
+
+concurrency:
+  group: make-reel
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  # Google Drive folders (YNK_Reel_Assets and its 06_Completed_Reels subfolder)
+  ASSETS_FOLDER_ID: 19-X4brdPZ92MPRwj-kWQWz5X0JyJnUKZ
+  COMPLETED_FOLDER_ID: 1vCPRI8xu2Ra2KjXqY9_Jc0A5ySnQmatd
+  ARTICLE_URL: ${{ inputs.article_url }}
+  VOICE: ${{ inputs.voice }}
+  SECONDS_TARGET: ${{ inputs.seconds }}
+  REEL_ID_INPUT: ${{ inputs.reel_id }}
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check secrets
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RCLONE_CONFIG_SECRET: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          missing=0
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Add the ANTHROPIC_API_KEY repository secret (README, Run it in the cloud)"; missing=1; }
+          [ -n "$RCLONE_CONFIG_SECRET" ] || { echo "::error::Add the RCLONE_CONFIG repository secret (README, Run it in the cloud)"; missing=1; }
+          exit $missing
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache models (Whisper, Chatterbox, Kokoro)
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            models
+          key: models-${{ inputs.voice }}-v1
+
+      - name: Set up Google Drive access (rclone)
+        env:
+          RCLONE_CONFIG_SECRET: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_SECRET" > ~/.config/rclone/rclone.conf
+          rclone lsf "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:" --max-depth 1 > /dev/null \
+            || { echo "::error::rclone can't open 06_Completed_Reels. Check the RCLONE_CONFIG secret (remote must be named gdrive)."; exit 1; }
+
+      - name: Install Python packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r pipeline/requirements.txt
+          if [ "$VOICE" = "my-voice" ]; then
+            pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            pip install -r pipeline/requirements-chatterbox.txt
+          else
+            pip install -r pipeline/requirements-kokoro.txt
+          fi
+
+      - name: Install Node packages
+        run: npm ci
+
+      - name: Get your voice sample from Google Drive
+        if: inputs.voice == 'my-voice'
+        run: |
+          mkdir -p voice_samples
+          rclone copy "gdrive,root_folder_id=$ASSETS_FOLDER_ID:" voice_samples --max-depth 1 --include "voice_sample.*"
+          sample=$(ls voice_samples/voice_sample.* 2>/dev/null | head -n1)
+          [ -n "$sample" ] || { echo "::error::Put voice_sample.wav (or .mp3) in the YNK_Reel_Assets folder in Google Drive."; exit 1; }
+          echo "VOICE_SAMPLE=$sample" >> "$GITHUB_ENV"
+          echo "Using $sample"
+
+      - name: Script, voice and captions
+        id: make
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          voice_arg=chatterbox
+          [ "$VOICE" = "placeholder" ] && voice_arg=kokoro
+          args=("$ARTICLE_URL" --voice "$voice_arg" --seconds "$SECONDS_TARGET")
+          [ -n "$REEL_ID_INPUT" ] && args+=(--reel "$REEL_ID_INPUT")
+          [ -n "${VOICE_SAMPLE:-}" ] && args+=(--sample "$VOICE_SAMPLE")
+          python pipeline/make_reel.py "${args[@]}"
+
+      - name: Render
+        env:
+          REEL_ID: ${{ steps.make.outputs.reel_id }}
+        run: node scripts/render.mjs "$REEL_ID" --no-drive --browser-executable="$(command -v google-chrome)" --concurrency=4
+
+      - name: Save to Google Drive (06_Completed_Reels)
+        env:
+          REEL_ID: ${{ steps.make.outputs.reel_id }}
+        run: |
+          date=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['article'].get('date') or '')" "public/reels/$REEL_ID/reel.json")
+          [ -n "$date" ] || date=$(date +%F)
+          suffix=""
+          [ "$VOICE" = "placeholder" ] && suffix="_placeholder-voice"
+          name="${date}_${REEL_ID}${suffix}.mp4"
+          v=2
+          while rclone lsf "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:" --files-only | grep -qxF "$name"; do
+            name="${date}_${REEL_ID}${suffix}_v${v}.mp4"; v=$((v+1))
+          done
+          rclone copyto "out/$REEL_ID.mp4" "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:$name"
+          echo "Saved to Google Drive: YNK_Reel_Assets/06_Completed_Reels/$name"
+          echo "### Saved \`$name\` to [06_Completed_Reels](https://drive.google.com/drive/folders/$COMPLETED_FOLDER_ID)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the reel files as a download
+        if: always() && steps.make.outputs.reel_id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ steps.make.outputs.reel_id }}
+          path: |
+            out/*.mp4
+            public/reels/${{ steps.make.outputs.reel_id }}/
+          retention-days: 14
