@@ -87,8 +87,11 @@ def main() -> None:
     words = round(args.seconds * 160 / 60)
 
     client = anthropic.Anthropic()
-    response = client.messages.create(
+    # Server-side fallback: if the request is declined, the API retries it on a fallback model.
+    response = client.beta.messages.create(
         model=args.model,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
         max_tokens=16000,
         thinking={"type": "adaptive"},
         output_config={"effort": "high", "format": {"type": "json_schema", "schema": REEL_SCHEMA}},

@@ -1,0 +1,3 @@
+# Optional placeholder voice (placeholder_tts.py). Don't install in the same env as Chatterbox:
+# they need different numpy versions.
+kokoro-onnx>=0.4

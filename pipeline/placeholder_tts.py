@@ -68,6 +68,8 @@ def main() -> None:
         print(f"  {scene['id']}: done")
 
     wav = np.concatenate(chunks)
+    for old in folder.glob("narration.*"):
+        old.unlink()
     sf.write(folder / "narration.wav", wav, sr)
     (folder / "tts_timing.json").write_text(json.dumps(timing, indent=2), encoding="utf-8")
     print(f"Saved {folder / 'narration.wav'} ({len(wav) / sr:.1f}s, voice {args.voice})")
