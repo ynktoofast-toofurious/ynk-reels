@@ -1,0 +1,115 @@
+{
+  "id": "drc-formal-jobs-fr",
+  "article": {
+    "title": "Croissance sans suffisamment d’emplois formels : le cas de la RDC",
+    "url": "https://ynk-techusa.com/latest/growth-without-enough-formal-jobs",
+    "type": "study",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Emplois en RDC",
+      "title": "Les mines portent l'économie. Où sont les emplois ?",
+      "highlight": "Où sont les emplois ?",
+      "icon": "icon_mineral_ore_primary",
+      "source": "",
+      "narration": "Les mines représentent plus d'un tiers de l'économie du Congo. Alors pourquoi emploient-elles si peu de monde ?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Une économie portée par les mines",
+      "body": "Les mines pèsent lourd dans la production de la RDC. La question : cette richesse crée-t-elle des emplois formels et payés pour les Congolais ?",
+      "icon": "icon_mineral_ore_primary",
+      "facts": null,
+      "narration": "Voici le contexte. La République démocratique du Congo produit d'énormes volumes de cuivre et de cobalt, les métaux des batteries et des réseaux électriques. Les mines apportent des investissements et des recettes d'exportation. Mais elles utilisent beaucoup de machines et relativement peu de travailleurs. Cette croissance crée-t-elle des emplois formels ?",
+      "source": ""
+    },
+    {
+      "id": "gap",
+      "type": "compare",
+      "title": "Production contre emplois",
+      "left": {
+        "value": "36,6 %",
+        "label": "Part des mines dans le PIB",
+        "status": "observed"
+      },
+      "right": {
+        "value": "2,5 %",
+        "label": "Part des mines dans l'emploi",
+        "status": "observed"
+      },
+      "source": "Banque mondiale, Rapport RDC, oct. 2026",
+      "narration": "Selon la Banque mondiale, les mines pèsent environ 36,6 pour cent du PIB, mais seulement 2,5 pour cent de l'emploi total."
+    },
+    {
+      "id": "informal",
+      "type": "stat",
+      "value": "~90 %",
+      "label": "de l'emploi en RDC est informel",
+      "icon": "icon_users_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "Banque mondiale, Rapport RDC, oct. 2026",
+      "narration": "Et environ 90 pour cent du travail est informel. Une forte production ne suffit pas à créer des emplois payés pour tous."
+    },
+    {
+      "id": "mechanisms",
+      "type": "points",
+      "title": "Trois mécanismes à tester",
+      "items": [
+        {
+          "icon": "icon_network_connect_primary",
+          "text": "Chaînes de valeur : maintenance, logiciel et logistique achetés localement ?"
+        },
+        {
+          "icon": "icon_briefcase_primary",
+          "text": "Croissance des entreprises : financement et compétences pour les fournisseurs locaux ?"
+        },
+        {
+          "icon": "icon_clock_primary",
+          "text": "Maturité : emplois de chantier contre postes permanents"
+        }
+      ],
+      "source": "Étude YNK Tech",
+      "narration": "L'étude teste trois mécanismes. La maintenance, le logiciel et la logistique sont-ils achetés localement ? Les fournisseurs congolais ont-ils accès au financement et à du personnel qualifié ? Et confond-on emplois de chantier temporaires et postes permanents ?"
+    },
+    {
+      "id": "next",
+      "type": "timeline",
+      "title": "Suivre l'argent jusqu'au salaire",
+      "steps": [
+        {
+          "label": "Financement",
+          "text": "Fonds réellement décaissés"
+        },
+        {
+          "label": "Marchés",
+          "text": "Contrats et fournisseurs locaux"
+        },
+        {
+          "label": "Embauche",
+          "text": "Techniciens sur la fiche de paie"
+        },
+        {
+          "label": "Rétention",
+          "text": "Des emplois qui durent"
+        }
+      ],
+      "source": "Étude YNK Tech",
+      "narration": "La prochaine étape suit chaque projet, du financement aux marchés, à l'embauche, puis à la rétention, et compte les emplois techniques par million de dollars décaissé."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Lisez l'étude complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus.",
+      "headline": "Lire l'étude complète",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ],
+  "lang": "fr"
+}

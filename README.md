@@ -236,3 +236,12 @@ scripts/render.mjs     npm run render -- <reel-id>
 - Text stays inside the platform safe zone (220 px from the top, 380 px from the bottom), so likes, comments and the caption bar never cover it.
 - Bar and stat animations trigger when you say the number, so say numbers that appear on screen ("265,000" on screen, "265,000" spoken).
 - To restyle, edit `src/brand.ts` and the scene components; Remotion Studio hot-reloads as you save.
+
+## French reels
+
+Add `"lang": "fr"` to a reel.json (see `public/reels/*-fr/`). Then:
+
+- On-screen labels, dates and the end card switch to French (`src/i18n.ts`).
+- `placeholder_tts.py` uses the French Kokoro voice `ff_siwis`.
+- `chatterbox_tts.py` clones your voice in French with Chatterbox Multilingual (same voice sample).
+- Pronunciation fixes for French live in `pipeline/pronounce.py` (e.g. "i grec ène ka Tech U S A point com").

@@ -12,6 +12,7 @@ import { HookScene } from "./scenes/HookScene";
 import { PointsScene } from "./scenes/PointsScene";
 import { StatScene } from "./scenes/StatScene";
 import { TimelineScene } from "./scenes/TimelineScene";
+import { LangContext } from "./i18n";
 import type { Captions as CaptionsData, Reel as ReelData, ReelProps, Scene } from "./types";
 
 export type ReelData_ = { reel: ReelData; captions: CaptionsData; music: string | null };
@@ -45,6 +46,7 @@ export const Reel: React.FC<FullProps> = ({ reelId, data, showCaptions, musicVol
   const timing = new Map(captions.scenes.map((s) => [s.id, s]));
 
   return (
+    <LangContext.Provider value={reel.lang ?? "en"}>
     <AbsoluteFill>
       <Background />
       <Header type={reel.article.type} date={reel.article.date} />
@@ -66,5 +68,6 @@ export const Reel: React.FC<FullProps> = ({ reelId, data, showCaptions, musicVol
       <Audio src={staticFile(`reels/${reelId}/${captions.audio}`)} />
       {music && <Audio src={staticFile(music)} volume={musicVolume} loop />}
     </AbsoluteFill>
+    </LangContext.Provider>
   );
 };

@@ -28,6 +28,7 @@ export type Scene = HookScene | StatScene | BarsScene | CompareScene | TimelineS
 
 export type Reel = {
   id: string;
+  lang?: "en" | "fr";
   article: { title: string; url: string; type: string; date: string };
   scenes: Scene[];
 };

@@ -1,0 +1,165 @@
+{
+  "id": "lobito-corridor-fr",
+  "article": {
+    "title": "Le corridor de Lobito : des exportations minières à la transformation économique",
+    "url": "https://ynk-techusa.com/latest/the-lobito-corridor-from-mineral-exports-to-economic-transformation",
+    "type": "study",
+    "date": "2026-11-24"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "narration": "Une voie ferrée de 1931 pourrait changer la façon dont le cuivre du Congo rejoint le monde. Mais le corridor de Lobito est-il une vraie transformation, ou juste des exportations plus rapides ?",
+      "kicker": "Le corridor de Lobito",
+      "title": "Vraie transformation, ou exportations plus rapides ?",
+      "highlight": "plus rapides ?",
+      "icon": "icon_rail_freight_primary",
+      "source": ""
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Qu'est-ce que le corridor de Lobito ?",
+      "body": "Une route ferroviaire et portuaire qui relie la Copperbelt, au Congo et en Zambie, au port de Lobito, sur la côte atlantique de l'Angola.",
+      "icon": "icon_route_corridor_primary",
+      "facts": [
+        {
+          "value": "1300 km",
+          "label": "ligne angolaise, Lobito-Luau"
+        },
+        {
+          "value": "3",
+          "label": "pays : Angola, RDC, Zambie"
+        }
+      ],
+      "narration": "D'abord, le contexte. Le corridor de Lobito est une route ferroviaire et portuaire qui relie la Copperbelt, au Congo et en Zambie, au port de Lobito, sur la côte atlantique de l'Angola. D'autres routes partent vers l'est et le sud, vers Durban, Beira ou Dar es Salaam. Lobito promet un chemin plus court vers l'ouest.",
+      "source": "ITIE 2026 ; Payne Institute"
+    },
+    {
+      "id": "history",
+      "type": "timeline",
+      "narration": "Le chemin de fer de Benguela a relié l'Atlantique à la Copperbelt dès 1931. Le fret a culminé en 1973, puis la guerre civile angolaise a détruit la ligne. Une nouvelle concession de fret a démarré en 2024.",
+      "title": "Pas une nouvelle voie ferrée",
+      "steps": [
+        {
+          "label": "1931",
+          "text": "Chemin de fer de Benguela achevé"
+        },
+        {
+          "label": "1973",
+          "text": "Fret record, près de 3,3 Mt"
+        },
+        {
+          "label": "1975-2002",
+          "text": "La guerre civile endommage la ligne"
+        },
+        {
+          "label": "2024",
+          "text": "Début de la concession de fret"
+        }
+      ],
+      "evidence": "observed",
+      "source": "Rapport ITIE sur le corridor de Lobito, 2026 [1]"
+    },
+    {
+      "id": "freight",
+      "type": "bars",
+      "narration": "Depuis, le fret est passé de 96 000 tonnes à 265 000. L'opérateur prévoit 400 000 cette année. C'est encore moins de 9 pour cent de l'objectif.",
+      "title": "Fret sur la ligne angolaise",
+      "unit": "milliers de tonnes",
+      "bars": [
+        {
+          "label": "2024",
+          "value": 96,
+          "display": "96k",
+          "status": "observed"
+        },
+        {
+          "label": "2025",
+          "value": 265,
+          "display": "265k",
+          "status": "observed"
+        },
+        {
+          "label": "2026*",
+          "value": 400,
+          "display": "400k",
+          "status": "projected"
+        }
+      ],
+      "note": "*Prévision de l'opérateur = 8,7 % de l'objectif de 4,6 Mt",
+      "source": "DFC ; Lusa [2][3]"
+    },
+    {
+      "id": "money",
+      "type": "compare",
+      "narration": "Le plus grand écart, c'est l'argent. L'investissement total est estimé entre 6 et 8 milliards de dollars. Le financement engagé pour la ligne angolaise ? 753 millions.",
+      "title": "Ambition contre fonds engagés",
+      "left": {
+        "value": "6-8 Md$",
+        "label": "Investissement total estimé",
+        "status": "scenario"
+      },
+      "right": {
+        "value": "753 M$",
+        "label": "Financement DFC + DBSA pour l'Angola",
+        "status": "committed"
+      },
+      "source": "ITIE 2026 ; DFC [1][2]"
+    },
+    {
+      "id": "economy",
+      "type": "stat",
+      "narration": "Les minerais représentent environ 95 pour cent des exportations du Congo. Mais le pays raffine déjà beaucoup. La production de cuivre raffiné a augmenté de 18 pour cent en 2024.",
+      "value": "95 %",
+      "label": "des exportations de la RDC sont des minerais",
+      "secondary": {
+        "value": "+18 %",
+        "label": "cuivre raffiné, 2024 (2,56 Mt)"
+      },
+      "icon": "icon_mineral_ore_primary",
+      "evidence": "observed",
+      "source": "USGS, Congo (Kinshasa) 2024 [4]"
+    },
+    {
+      "id": "value",
+      "type": "points",
+      "narration": "Un fret moins cher ne construira pas d'usines à lui seul. Le vrai test, c'est la valeur locale : transformation, emplois logistiques, chaîne du froid, électricité et compétences.",
+      "title": "Ce qui fait d'un rail un levier de développement",
+      "items": [
+        {
+          "icon": "icon_factory_primary",
+          "text": "Transformation du cuivre et fabrication"
+        },
+        {
+          "icon": "icon_route_corridor_primary",
+          "text": "Entrepôts, réparation et logistique"
+        },
+        {
+          "icon": "icon_shopping_cart_primary",
+          "text": "Collecte agricole et chaîne du froid"
+        },
+        {
+          "icon": "icon_lightbulb_primary",
+          "text": "Électricité fiable"
+        },
+        {
+          "icon": "icon_users_primary",
+          "text": "Formation professionnelle"
+        }
+      ],
+      "source": "Analyse YNK Tech"
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Lisez l'étude complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus.",
+      "headline": "Lire l'étude complète",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ],
+  "lang": "fr"
+}

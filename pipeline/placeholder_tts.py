@@ -45,7 +45,7 @@ def sentences(text: str) -> list[str]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--reel", required=True)
-    ap.add_argument("--voice", default="af_heart", help="Kokoro voice, e.g. af_heart, am_michael, bf_emma")
+    ap.add_argument("--voice", default=None, help="Kokoro voice, e.g. af_heart, am_michael, bf_emma (default: af_heart; ff_siwis for French reels)")
     ap.add_argument("--speed", type=float, default=1.05)
     args = ap.parse_args()
 
@@ -55,12 +55,14 @@ def main() -> None:
     tts = Kokoro(str(MODELS / "kokoro-v1.0.int8.onnx"), str(MODELS / "voices-v1.0.bin"))
     folder = ROOT / "public" / "reels" / args.reel
     reel = json.loads((folder / "reel.json").read_text(encoding="utf-8"))
+    lang = reel.get("lang", "en")
+    args.voice = args.voice or ("ff_siwis" if lang == "fr" else "af_heart")
 
     chunks, timing, t, sr = [], [], 0.25, 24000
     chunks.append(np.zeros(int(0.25 * sr), dtype=np.float32))
     for scene in reel["scenes"]:
         for sent in sentences(scene["narration"]):
-            audio, sr = tts.create(spoken(sent), voice=args.voice, speed=args.speed, lang="en-us")
+            audio, sr = tts.create(spoken(sent, lang), voice=args.voice, speed=args.speed, lang="fr-fr" if lang == "fr" else "en-us")
             audio = np.asarray(audio, dtype=np.float32)
             timing.append({"scene": scene["id"], "text": sent, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
             chunks += [audio, np.zeros(int(SENTENCE_GAP * sr), dtype=np.float32)]

@@ -1,10 +1,12 @@
 import React from "react";
 import { C, FONT_BODY, SAFE } from "../brand";
 import { useEnter } from "./anim";
+import { useT } from "../i18n";
 
 /** source_citation_badge.svg style footer, sits just above the bottom safe zone. */
 export const SourceLine: React.FC<{ text?: string }> = ({ text }) => {
   const p = useEnter(10, 18);
+  const T = useT();
   if (!text) return null;
   return (
     <div
@@ -26,7 +28,7 @@ export const SourceLine: React.FC<{ text?: string }> = ({ text }) => {
         opacity: p,
       }}
     >
-      <span style={{ color: C.primary, fontWeight: 600 }}>Source</span>
+      <span style={{ color: C.primary, fontWeight: 600 }}>{T.source}</span>
       {text}
     </div>
   );

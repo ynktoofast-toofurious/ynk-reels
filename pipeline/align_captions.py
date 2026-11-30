@@ -48,12 +48,12 @@ def audio_duration(path: Path) -> float:
         return len(decode_audio(str(path))) / 16000
 
 
-def whisper_words(audio: Path, model_size: str, script_text: str) -> list[dict]:
+def whisper_words(audio: Path, model_size: str, script_text: str, lang: str = "en") -> list[dict]:
     from faster_whisper import WhisperModel
 
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
     segments, _ = model.transcribe(
-        str(audio), language="en", word_timestamps=True, vad_filter=True,
+        str(audio), language=lang, word_timestamps=True, vad_filter=True,
         initial_prompt=script_text[:800],  # helps with names like Lobito, Kolwezi, YNK
     )
     words = []
@@ -136,7 +136,7 @@ def main() -> None:
         engine = "tts-timing"
     else:
         print(f"Transcribing {audio.name} with Whisper '{args.model}' on CPU (about 1-3 minutes)...")
-        heard = whisper_words(audio, args.model, " ".join(w["text"] for w in script))
+        heard = whisper_words(audio, args.model, " ".join(w["text"] for w in script), reel.get("lang", "en"))
         engine = f"faster-whisper-{args.model}"
 
     words = align(script, heard)
