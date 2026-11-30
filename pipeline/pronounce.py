@@ -12,6 +12,11 @@ REPLACEMENTS = [
     (r"\bynk[\s-]?tech[\s-]?usa\b", "Y N K Tech USA"),
     # brand: "Y N K"
     (r"\bYNK\b", "Y N K"),
+    # abbreviations: "U.S." -> "U S" so the dots aren't read as sentence breaks
+    (r"\bU\.S\.(?=[\s,;:]|$)", "U S"),
+    (r"\bU\.K\.(?=[\s,;:]|$)", "U K"),
+    # company names
+    (r"\bVeeam\b", "Veem"),
 ]
 
 

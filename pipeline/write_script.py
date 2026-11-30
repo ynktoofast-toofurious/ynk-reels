@@ -68,6 +68,8 @@ Rules:
   "THE BACKSTORY", "body" is a 1-2 sentence on-screen summary (under 170 characters), "facts" holds
   0-3 short background facts from the article (value under 10 characters, label under 30).
   When a data scene starts, briefly say what is being measured before giving the number.
+- EXCEPTION, job-opening roundups (e.g. a "Hiring Radar" of open roles): NO context scene. Go straight
+  to the point: 5-6 scenes, about 120 words (~50 seconds) total, overriding the length above.
 - Last scene is "cta" ("Read the full {kind} on ynk-techusa.com, and follow YNK Tech for more.").
 - 6 to 8 scenes. Use the visual types that fit the data: stat (one big number), bars (2-5 values),
   compare (two numbers side by side), timeline (3-5 dated steps), points (3-5 short items).

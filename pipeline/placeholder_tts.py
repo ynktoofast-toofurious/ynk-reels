@@ -39,7 +39,7 @@ def ensure_models() -> None:
 
 
 def sentences(text: str) -> list[str]:
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
+    return [s.strip() for s in re.split(r"(?<=[.!?])(?<![A-Z]\.[A-Z]\.)\s+", text) if s.strip()]
 
 
 def main() -> None:

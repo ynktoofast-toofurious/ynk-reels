@@ -11,35 +11,11 @@
       "id": "hook",
       "type": "hook",
       "kicker": "Data & BI hiring radar",
-      "title": "9 data jobs. Can you actually apply?",
-      "highlight": "actually apply?",
+      "title": "9 data & BI jobs open now",
+      "highlight": "open now",
       "icon": "icon_briefcase_primary",
       "source": "",
-      "narration": "We checked nine real data and BI job openings. Before you polish your résumé, ask one question: can you actually apply?"
-    },
-    {
-      "id": "context",
-      "type": "context",
-      "kicker": "THE BACKSTORY",
-      "title": "What is a data and BI role?",
-      "body": "Analysts and engineers who turn raw data into dashboards and reports that help a business decide what to do next.",
-      "icon": "icon_database_primary",
-      "facts": [
-        {
-          "value": "9",
-          "label": "employer-listed openings"
-        },
-        {
-          "value": "6",
-          "label": "employer groups"
-        },
-        {
-          "value": "3",
-          "label": "regions: U.S., Europe, South Africa"
-        }
-      ],
-      "narration": "Some background. Business intelligence, or BI, means turning raw data into dashboards and reports that help a company make decisions. Every Monday, Y N K Tech curates a shortlist of real openings. This week: nine roles from six employers, across the U.S., Europe and South Africa.",
-      "source": ""
+      "narration": "Nine data and BI jobs are open right now, in the U.S., Europe and South Africa. Here's what you need to know."
     },
     {
       "id": "skills",
@@ -50,7 +26,7 @@
       "evidence": "observed",
       "secondary": null,
       "source": "YNK Tech, 9 postings checked Nov 29, 2026",
-      "narration": "Here's the common thread. SQL and Python show up in all nine postings. But a mention isn't the same bar everywhere: the internship lists them as preferred, while senior engineering roles expect much more."
+      "narration": "All nine ask for SQL and Python. The internship lists them as a plus. Senior roles expect much more."
     },
     {
       "id": "location",
@@ -75,7 +51,7 @@
         }
       ],
       "source": "Employer postings, Nov 29, 2026",
-      "narration": "Six of the nine are remote, but every one is tied to a country. U.S. remote roles stay in the U.S. One European role is Romania only. Another is limited to the UK, Spain or Germany. So check eligibility first."
+      "narration": "Six are remote, but none are worldwide. Remote U.S. roles stay in the country. Veeam's role is Romania only. Airalo hires in the UK, Spain or Germany."
     },
     {
       "id": "pay",
@@ -92,37 +68,33 @@
         "status": "observed"
       },
       "source": "Employer postings, Nov 29, 2026",
-      "narration": "Five postings disclose pay, but read the definition. PENN Interactive lists a base salary of 80 to 115 thousand dollars. Veeam's Texas range, 114 to 190 thousand, is total compensation, bonus included."
+      "narration": "Five list pay. Penn Interactive: 80 to 115 thousand dollars, base salary. Veeam in Texas: 114 to 190 thousand, bonus included."
     },
     {
       "id": "plan",
       "type": "timeline",
-      "title": "A focused application plan",
+      "title": "How to apply",
       "steps": [
         {
           "label": "Eligible",
-          "text": "Pick 2-3 roles you can legally take"
+          "text": "Pick roles you can legally take"
         },
         {
           "label": "Evidence",
-          "text": "One portfolio project with quality checks"
+          "text": "One solid portfolio project"
         },
         {
-          "label": "Practice",
-          "text": "Explain a join, a metric, a failure"
-        },
-        {
-          "label": "Track",
-          "text": "Apply on the employer page, log each step"
+          "label": "Apply",
+          "text": "On the employer's page, and track it"
         }
       ],
       "source": "YNK Tech application guide",
-      "narration": "The plan: pick two or three roles you're eligible for. Build one portfolio project with real quality checks. Practice explaining a join, a metric and a failure. Then apply on the employer's page, and track every step."
+      "narration": "To apply: pick roles you're eligible for, bring one solid portfolio project, and apply on the employer's page."
     },
     {
       "id": "cta",
       "type": "cta",
-      "narration": "Get all nine roles and free resources on ynk-techusa.com, and follow YNK Tech for more.",
+      "narration": "See all nine roles on ynk-techusa.com, and follow YNK Tech for more.",
       "headline": "See all 9 roles",
       "url": "ynk-techusa.com",
       "source": ""
