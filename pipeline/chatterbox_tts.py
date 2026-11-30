@@ -23,6 +23,8 @@ import re
 import time
 from pathlib import Path
 
+from pronounce import spoken
+
 ROOT = Path(__file__).resolve().parent.parent
 SENTENCE_GAP = 0.18
 SCENE_GAP = 0.40
@@ -74,7 +76,7 @@ def main() -> None:
     pieces = [silence(0.25)]
     for scene in reel["scenes"]:
         for sent in sentences(scene["narration"]):
-            wav = model.generate(sent, exaggeration=args.exaggeration, cfg_weight=args.cfg_weight, **prompt)
+            wav = model.generate(spoken(sent), exaggeration=args.exaggeration, cfg_weight=args.cfg_weight, **prompt)
             pieces += [wav.detach().cpu(), silence(SENTENCE_GAP)]
         pieces.append(silence(SCENE_GAP))
         print(f"  {scene['id']}: done ({time.time() - t0:.0f}s elapsed)", flush=True)

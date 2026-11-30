@@ -1,0 +1,26 @@
+"""How names should be SPOKEN, separate from how they're written on screen and in captions.
+
+TTS engines read "ynk-techusa.com" as one word ("inktecusa"). Narration is passed through
+spoken() right before text-to-speech; reel.json and the captions keep the normal spelling.
+Add your own entries to REPLACEMENTS.
+"""
+import re
+
+REPLACEMENTS = [
+    # website: "Y N K Tech USA dot com"
+    (r"\bynk[\s-]?tech[\s-]?usa\.com\b", "Y N K Tech USA dot com"),
+    (r"\bynk[\s-]?tech[\s-]?usa\b", "Y N K Tech USA"),
+    # brand: "Y N K"
+    (r"\bYNK\b", "Y N K"),
+]
+
+
+def spoken(text: str) -> str:
+    for pattern, say in REPLACEMENTS:
+        text = re.sub(pattern, say, text, flags=re.IGNORECASE)
+    return text
+
+
+if __name__ == "__main__":
+    import sys
+    print(spoken(" ".join(sys.argv[1:]) or "Read the full study on ynk-techusa.com, and follow YNK Tech for more."))

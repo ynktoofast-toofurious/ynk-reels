@@ -1,7 +1,7 @@
-"""Step 2: have Claude turn article.json into a ~60 second reel script (reel.json).
+"""Step 2: have Claude turn article.json into a ~80 second reel script (reel.json).
 
 Usage:
-    python pipeline/write_script.py --reel <reel-id> [--seconds 60]
+    python pipeline/write_script.py --reel <reel-id> [--seconds 80]
 
 Needs an Anthropic API key: set ANTHROPIC_API_KEY (PowerShell: $env:ANTHROPIC_API_KEY="sk-ant-...").
 No key? Paste article.json into Claude chat with the prompt in this file and save the answer as reel.json.
@@ -47,6 +47,8 @@ SCENE_SCHEMAS = [
                       "right": obj({"value": S, "label": S, "status": EV})}),
     scene("timeline", {"title": S, "evidence": EV, "steps": {"type": "array", "items": obj({"label": S, "text": S})}}),
     scene("points", {"title": S, "items": {"type": "array", "items": obj({"icon": ICON, "text": S})}}),
+    scene("context", {"kicker": S, "title": S, "body": S, "icon": ICON,
+                      "facts": {"anyOf": [{"type": "array", "items": obj({"value": S, "label": S})}, {"type": "null"}]}}),
     scene("cta", {"headline": S, "url": S}),
 ]
 
@@ -60,9 +62,14 @@ The creator records the narration in their own voice, so write it the way a shar
 
 Rules:
 - Total narration about {words} words (~{seconds} seconds at 160 words per minute). Short sentences.
-- Scene 1 is a "hook": a question or surprising contrast in the first 3 seconds. Last scene is "cta"
-  ("Read the full {kind} on ynk-techusa.com, and follow YNK Tech for more.").
-- 5 to 7 scenes. Use the visual types that fit the data: stat (one big number), bars (2-5 values),
+- Scene 1 is a "hook": a question or surprising contrast in the first 3 seconds.
+- Scene 2 is "context" (the backstory), BEFORE any statistics: explain what the topic is, where it is,
+  and why it matters, for a viewer who has never heard of it. 40-60 words of narration. "kicker" is
+  "THE BACKSTORY", "body" is a 1-2 sentence on-screen summary (under 170 characters), "facts" holds
+  0-3 short background facts from the article (value under 10 characters, label under 30).
+  When a data scene starts, briefly say what is being measured before giving the number.
+- Last scene is "cta" ("Read the full {kind} on ynk-techusa.com, and follow YNK Tech for more.").
+- 6 to 8 scenes. Use the visual types that fit the data: stat (one big number), bars (2-5 values),
   compare (two numbers side by side), timeline (3-5 dated steps), points (3-5 short items).
 - Every number must come from the article. Never invent or round in a way that changes meaning.
   Tag each number's evidence: observed (measured), projected (forecast), committed (pledged money),
@@ -78,7 +85,7 @@ Rules:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--reel", required=True)
-    ap.add_argument("--seconds", type=int, default=60)
+    ap.add_argument("--seconds", type=int, default=80)
     ap.add_argument("--model", default="claude-opus-5-5")
     args = ap.parse_args()
 

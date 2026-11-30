@@ -6,6 +6,7 @@ import { Header } from "./components/Header";
 import { SourceLine } from "./components/SourceLine";
 import { BarsScene } from "./scenes/BarsScene";
 import { CompareScene } from "./scenes/CompareScene";
+import { ContextScene } from "./scenes/ContextScene";
 import { CtaScene } from "./scenes/CtaScene";
 import { HookScene } from "./scenes/HookScene";
 import { PointsScene } from "./scenes/PointsScene";
@@ -23,6 +24,7 @@ const SCENES: Record<Scene["type"], React.FC<any>> = {
   compare: CompareScene,
   timeline: TimelineScene,
   points: PointsScene,
+  context: ContextScene,
   cta: CtaScene,
 };
 

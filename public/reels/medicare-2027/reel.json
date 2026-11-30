@@ -1,0 +1,104 @@
+{
+  "id": "medicare-2027",
+  "article": {
+    "title": "Medicare’s 2027 outpatient reset: lower drug copayments, uneven hospital effects",
+    "url": "https://ynk-techusa.com/latest/medicare-2027-outpatient-payments-provider-beneficiary-effects",
+    "type": "analysis",
+    "date": "2026-11-22"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Medicare 2027",
+      "title": "Lower copays. Uneven hospital effects.",
+      "highlight": "Uneven hospital effects.",
+      "icon": "icon_bank_institution_primary",
+      "source": "",
+      "narration": "Medicare's 2027 outpatient rule cuts what patients pay for some hospital drugs. So who wins, and who loses?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "What is the 340B program?",
+      "body": "Eligible hospitals buy many outpatient drugs at a discount. Medicare then pays them its own rate, tied to the drug's average sales price.",
+      "icon": "icon_bank_institution_primary",
+      "facts": null,
+      "narration": "Here's the backstory. Under the 340B program, eligible hospitals can buy many outpatient drugs at a discount. Medicare then reimburses those drugs at its own rate, tied to the average sales price, and patients pay a share as coinsurance. In 2027, Medicare is changing that rate.",
+      "source": ""
+    },
+    {
+      "id": "cut",
+      "type": "stat",
+      "value": "32.1%",
+      "label": "payment cut for affected 340B drugs",
+      "icon": "icon_arrow_trend_down_accent",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "CMS OPPS 2027 final rule",
+      "narration": "For affected 340B drugs, Medicare's payment drops about 32.1 percent, from sales price plus 6 percent to minus 28 percent."
+    },
+    {
+      "id": "split",
+      "type": "compare",
+      "title": "Same rule, two summaries",
+      "left": {
+        "value": "-0.16%",
+        "label": "Total modeled payments, 3,502 hospitals",
+        "status": "projected"
+      },
+      "right": {
+        "value": "+6.67%",
+        "label": "Median hospital's modeled change",
+        "status": "projected"
+      },
+      "source": "YNK Tech analysis of CMS impact file",
+      "narration": "Across 3,502 hospitals, modeled payments dip just 0.16 percent overall. Yet the median hospital gains 6.67 percent."
+    },
+    {
+      "id": "groups",
+      "type": "points",
+      "title": "Who is most exposed",
+      "items": [
+        {
+          "icon": "icon_users_primary",
+          "text": "Safety-net hospitals (DSH over 35%): -5.78%"
+        },
+        {
+          "icon": "icon_document_report_primary",
+          "text": "Major teaching hospitals: -4.36%"
+        },
+        {
+          "icon": "icon_bank_institution_primary",
+          "text": "Government hospitals: -3.40%"
+        },
+        {
+          "icon": "icon_arrow_trend_up_accent",
+          "text": "For-profit hospitals: +7.87%"
+        }
+      ],
+      "source": "YNK Tech analysis of CMS impact file",
+      "narration": "Safety-net hospitals: minus 5.78 percent. Major teaching hospitals: minus 4.36. For-profit hospitals: plus 7.87. That's exposure, not proof of cause."
+    },
+    {
+      "id": "patients",
+      "type": "stat",
+      "value": "$68",
+      "label": "less coinsurance on a $1,000 drug (illustrative)",
+      "icon": "icon_coin_primary",
+      "evidence": "scenario",
+      "secondary": null,
+      "source": "YNK Tech calculation",
+      "narration": "For patients, a drug with a 1,000 dollar sales price could mean about 68 dollars less in coinsurance. Who actually saves depends on their coverage."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

@@ -16,7 +16,7 @@ on:
         default: my-voice
       seconds:
         description: "Target length in seconds"
-        default: "60"
+        default: "80"
       reel_id:
         description: "Short name for the reel (optional, made from the link if empty)"
         required: false

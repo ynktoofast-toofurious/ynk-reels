@@ -19,6 +19,8 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 
+from pronounce import spoken
+
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "models"
 REL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -58,7 +60,7 @@ def main() -> None:
     chunks.append(np.zeros(int(0.25 * sr), dtype=np.float32))
     for scene in reel["scenes"]:
         for sent in sentences(scene["narration"]):
-            audio, sr = tts.create(sent, voice=args.voice, speed=args.speed, lang="en-us")
+            audio, sr = tts.create(spoken(sent), voice=args.voice, speed=args.speed, lang="en-us")
             audio = np.asarray(audio, dtype=np.float32)
             timing.append({"scene": scene["id"], "text": sent, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
             chunks += [audio, np.zeros(int(SENTENCE_GAP * sr), dtype=np.float32)]

@@ -1,0 +1,112 @@
+{
+  "id": "tech-hiring-shift",
+  "article": {
+    "title": "Where Global Tech Hiring Is Shifting",
+    "url": "https://ynk-techusa.com/latest/where-global-tech-hiring-is-shifting",
+    "type": "analysis",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Global tech hiring",
+      "title": "Where is tech hiring actually shifting?",
+      "highlight": "actually shifting?",
+      "icon": "icon_globe_primary",
+      "source": "",
+      "narration": "Everyone asks which region is winning the tech race. The better question: can a candidate actually get the job?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "The global race for tech talent",
+      "body": "Employers say they need tech skills. But location rules, work permits, pay and infrastructure decide who can actually be hired.",
+      "icon": "icon_network_connect_primary",
+      "facts": [
+        {
+          "value": "U.S.",
+          "label": "national openings data"
+        },
+        {
+          "value": "Europe",
+          "label": "five-country sample"
+        },
+        {
+          "value": "Africa",
+          "label": "tech vacancy sample"
+        }
+      ],
+      "narration": "Some background. Companies everywhere say they need data engineers, analysts and security specialists. But a job posting isn't open to everyone. Location rules, work authorization, pay transparency and internet access decide whether a skilled candidate abroad can actually apply. So we compared three regions.",
+      "source": ""
+    },
+    {
+      "id": "us",
+      "type": "stat",
+      "value": "7.5M",
+      "label": "U.S. job openings, all sectors",
+      "icon": "icon_briefcase_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "U.S. JOLTS, Sept 2026",
+      "narration": "In the U.S., there were about 7.5 million job openings in September. But that's the whole economy, not seven and a half million tech jobs."
+    },
+    {
+      "id": "germany",
+      "type": "bars",
+      "title": "German IT openings",
+      "unit": "thousand openings (estimates)",
+      "bars": [
+        {
+          "label": "2023",
+          "value": 149,
+          "display": "149k",
+          "status": "observed"
+        },
+        {
+          "label": "2026",
+          "value": 79,
+          "display": "79k",
+          "status": "projected"
+        }
+      ],
+      "note": "EU employs ~10.45M ICT specialists (2025)",
+      "source": "Eurostat; German IT estimates",
+      "narration": "Europe employs about 10.45 million ICT specialists. Yet German IT openings fell from 149,000 in 2023 to around 79,000 this year. Shortages and softer demand can coexist."
+    },
+    {
+      "id": "africa",
+      "type": "points",
+      "title": "Africa: talent vs. formal placement",
+      "items": [
+        {
+          "icon": "icon_users_primary",
+          "text": "Millions enter the labor market each year"
+        },
+        {
+          "icon": "icon_briefcase_primary",
+          "text": "Far fewer get wage jobs"
+        },
+        {
+          "icon": "icon_globe_primary",
+          "text": "Tech demand: South Africa, Nigeria, Kenya, Ghana, Egypt"
+        },
+        {
+          "icon": "icon_target_primary",
+          "text": "Measure training to offer to retention"
+        }
+      ],
+      "source": "World Bank; YNK vacancy sample",
+      "narration": "In Africa, millions of young people enter the labor market each year, and far fewer land wage jobs. Tech demand shows up in South Africa, Nigeria, Kenya, Ghana and Egypt. The real measure is the journey from training to offers to retention."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

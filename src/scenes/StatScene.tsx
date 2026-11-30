@@ -10,7 +10,8 @@ import { SceneProps, Stage } from "./common";
 export const StatScene: React.FC<SceneProps<S>> = ({ scene, words, start, durationInFrames }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const cue = cueFrame(words, start, fps, leadingNumber(scene.value), 10);
+  // The headline number starts counting up right away (never sits at 0 waiting for the word).
+  const cue = Math.min(20, cueFrame(words, start, fps, leadingNumber(scene.value), 10));
   const p = interpolate(frame, [cue, cue + 26], [0, 1], { easing: easeBrand, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const m = scene.value.match(/^([^\d]*)(\d+(?:\.\d+)?)(.*)$/);
   const target = m ? parseFloat(m[2]) : 0;

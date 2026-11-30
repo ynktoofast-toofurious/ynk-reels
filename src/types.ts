@@ -18,9 +18,13 @@ export type CompareScene = Base & {
 };
 export type TimelineScene = Base & { type: "timeline"; title: string; evidence?: Evidence; steps: { label: string; text: string }[] };
 export type PointsScene = Base & { type: "points"; title: string; items: { icon: string; text: string }[] };
+export type ContextScene = Base & {
+  type: "context"; kicker?: string; title: string; body: string; icon: string;
+  facts?: { value: string; label: string }[] | null;
+};
 export type CtaScene = Base & { type: "cta"; headline: string; url: string };
 
-export type Scene = HookScene | StatScene | BarsScene | CompareScene | TimelineScene | PointsScene | CtaScene;
+export type Scene = HookScene | StatScene | BarsScene | CompareScene | TimelineScene | PointsScene | ContextScene | CtaScene;
 
 export type Reel = {
   id: string;

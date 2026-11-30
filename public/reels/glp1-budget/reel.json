@@ -1,0 +1,141 @@
+{
+  "id": "glp1-budget",
+  "article": {
+    "title": "The GLP-1 budget equation",
+    "url": "https://ynk-techusa.com/latest/the-glp-1-budget-equation",
+    "type": "analysis",
+    "date": "2026-11-17"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "GLP-1 drugs",
+      "title": "Lower price. Higher bill?",
+      "highlight": "Higher bill?",
+      "icon": "icon_coin_primary",
+      "source": "",
+      "narration": "An employer negotiates a lower price on GLP-1 drugs, and still ends up spending more. How?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "What are GLP-1 drugs?",
+      "body": "Medicines like semaglutide, used for diabetes and, increasingly, weight loss. Employer health plans pay a large share of the bill.",
+      "icon": "icon_health_shield_primary",
+      "facts": [
+        {
+          "value": "~10x",
+          "label": "more GLP-1 use in plans covering weight loss, 2021-2024"
+        }
+      ],
+      "narration": "Some background. GLP-1 drugs, like semaglutide, treat diabetes and, increasingly, obesity. Demand has surged, and employers who pay for their workers' health plans feel it in the pharmacy budget. So many are negotiating lower prices. The catch: price is only one part of the bill.",
+      "source": "JAMA Health Forum"
+    },
+    {
+      "id": "coverage",
+      "type": "bars",
+      "title": "Firms covering GLP-1s for weight loss",
+      "unit": "% of firms offering health benefits, by size",
+      "bars": [
+        {
+          "label": "200-999",
+          "value": 16,
+          "display": "16%",
+          "status": "observed"
+        },
+        {
+          "label": "1k-5k",
+          "value": 29,
+          "display": "29%",
+          "status": "observed"
+        },
+        {
+          "label": "5k+",
+          "value": 33,
+          "display": "33%",
+          "status": "observed"
+        }
+      ],
+      "note": "Firm size in workers",
+      "source": "KFF Employer Health Benefits, 2026",
+      "narration": "Coverage is spreading. 16 percent of mid-size firms cover GLP-1s for weight loss, 29 percent of large firms, and 33 percent of the largest."
+    },
+    {
+      "id": "formula",
+      "type": "points",
+      "title": "The bill is three numbers multiplied",
+      "items": [
+        {
+          "icon": "icon_users_primary",
+          "text": "Members treated"
+        },
+        {
+          "icon": "icon_clock_primary",
+          "text": "Paid months per member"
+        },
+        {
+          "icon": "icon_coin_primary",
+          "text": "Net cost per month"
+        }
+      ],
+      "source": "YNK Tech model",
+      "narration": "The pharmacy bill is three numbers multiplied: how many members are treated, how many months they're paid for, and the net cost per month."
+    },
+    {
+      "id": "scenarios",
+      "type": "bars",
+      "title": "One 25% price cut, three outcomes",
+      "unit": "annual pharmacy cost, model plan",
+      "bars": [
+        {
+          "label": "Start",
+          "value": 1080,
+          "display": "$1.08M",
+          "status": "scenario"
+        },
+        {
+          "label": "Cut",
+          "value": 810,
+          "display": "$810k",
+          "status": "scenario"
+        },
+        {
+          "label": "+Users",
+          "value": 1215,
+          "display": "$1.22M",
+          "status": "scenario"
+        },
+        {
+          "label": "+Months",
+          "value": 1350,
+          "display": "$1.35M",
+          "status": "scenario"
+        }
+      ],
+      "note": "Illustrative model, not an employer result",
+      "source": "YNK Tech model",
+      "narration": "In a model plan, a 25 percent price cut drops spending from 1.08 million to 810,000 dollars. Treat 50 percent more members: 1.22 million. Add one more month each: 1.35 million. That's 25 percent above where you started."
+    },
+    {
+      "id": "clinical",
+      "type": "stat",
+      "value": "6.5%",
+      "label": "had cardiovascular events vs. 8.0% (SELECT trial)",
+      "icon": "icon_health_shield_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "SELECT trial (Novo Nordisk funded)",
+      "narration": "The health benefit is real. In the SELECT trial, 6.5 percent had cardiovascular events, versus 8 percent. But clinical benefit and financial break-even are different questions."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

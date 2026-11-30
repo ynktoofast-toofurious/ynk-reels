@@ -1,0 +1,120 @@
+{
+  "id": "congo-forest",
+  "article": {
+    "title": "Congo Forest Intelligence: Connecting Forest Evidence to Finance and Community Results",
+    "url": "https://ynk-techusa.com/latest/congo-forest-intelligence",
+    "type": "analysis",
+    "date": "2026-11-12"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Congo Basin forests",
+      "title": "Forest money is flowing. Is it working?",
+      "highlight": "Is it working?",
+      "icon": "icon_globe_primary",
+      "source": "",
+      "narration": "Big promises are being made to protect the Congo Basin's forests. Can anyone trace a promise all the way to results?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "Why the Congo Basin matters",
+      "body": "One of the largest tropical forests on Earth, across six countries. Protecting it is now tied to climate finance and payments to forest nations.",
+      "icon": "icon_globe_primary",
+      "facts": null,
+      "narration": "First, the backstory. The Congo Basin is one of the largest tropical forests on Earth, spread across six countries. At this year's climate summit, COP31, Congo pushed for payments to countries that protect their forests. As money follows those promises, tracking real results matters more than ever.",
+      "source": ""
+    },
+    {
+      "id": "loss",
+      "type": "bars",
+      "title": "Congo Basin primary forest loss",
+      "unit": "% of primary forest lost per year",
+      "bars": [
+        {
+          "label": "2023",
+          "value": 0.38,
+          "display": "0.38%",
+          "status": "observed"
+        },
+        {
+          "label": "2024",
+          "value": 0.44,
+          "display": "0.44%",
+          "status": "observed"
+        }
+      ],
+      "note": "About 780,000 hectares lost in 2024",
+      "source": "WRI, Feb 2026",
+      "narration": "Forest loss in the Congo Basin rose from 0.38 percent of primary forest in 2023 to 0.44 percent in 2024. That's about 780,000 hectares."
+    },
+    {
+      "id": "corridor",
+      "type": "stat",
+      "value": "540k",
+      "label": "km² stated for the Kivu-Kinshasa Green Corridor",
+      "icon": "icon_route_corridor_primary",
+      "evidence": "committed",
+      "secondary": null,
+      "source": "DRC Presidency, COP31",
+      "narration": "At COP31, the DRC promoted a Green Corridor covering more than 540,000 square kilometers. That's a stated footprint, not verified protected land."
+    },
+    {
+      "id": "existing",
+      "type": "points",
+      "title": "Systems already in place",
+      "items": [
+        {
+          "icon": "icon_magnifier_primary",
+          "text": "Global Nature Watch satellite alerts"
+        },
+        {
+          "icon": "icon_database_primary",
+          "text": "DRC national forest monitoring"
+        },
+        {
+          "icon": "icon_bank_institution_primary",
+          "text": "CAFI funding oversight"
+        }
+      ],
+      "source": "WRI; FAO; CAFI",
+      "narration": "Strong tools already exist: satellite alerts from Global Nature Watch, Congo's national forest monitoring, and CAFI's funding oversight."
+    },
+    {
+      "id": "chain",
+      "type": "timeline",
+      "title": "The missing link: one traceable chain",
+      "steps": [
+        {
+          "label": "Commitment",
+          "text": "A named, public promise"
+        },
+        {
+          "label": "Funding",
+          "text": "Dated money transferred"
+        },
+        {
+          "label": "Milestone",
+          "text": "Work actually delivered"
+        },
+        {
+          "label": "Outcome",
+          "text": "Forest and community results, checked"
+        }
+      ],
+      "source": "YNK Tech analysis",
+      "narration": "What's missing is one traceable chain: from a named commitment, to dated funding, to a milestone, to an outcome checked on the ground."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}
