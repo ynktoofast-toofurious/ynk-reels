@@ -126,16 +126,20 @@ jobs:
         env:
           REEL_ID: ${{ steps.make.outputs.reel_id }}
         run: |
-          date=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['article'].get('date') or '')" "public/reels/$REEL_ID/reel.json")
-          [ -n "$date" ] || date=$(date +%F)
+          read -r date lang < <(python -c "import json,sys;r=json.load(open(sys.argv[1]));print(r['article'].get('date') or '-', r.get('lang','en'))" "public/reels/$REEL_ID/reel.json")
+          [ "$date" != "-" ] || date=$(date +%F)
+          # Organized as <Language>/<date>/
+          folder="English/$date"; base="$REEL_ID"; tag=""
+          if [ "$lang" = "fr" ]; then folder="French/$date"; base="${REEL_ID%-fr}"; tag="_FR"; fi
           suffix=""
           [ "$VOICE" = "placeholder" ] && suffix="_placeholder-voice"
-          name="${date}_${REEL_ID}${suffix}.mp4"
+          name="${date}_${base}${tag}${suffix}.mp4"
           v=2
-          while rclone lsf "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:" --files-only | grep -qxF "$name"; do
-            name="${date}_${REEL_ID}${suffix}_v${v}.mp4"; v=$((v+1))
+          while rclone lsf "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:$folder" --files-only 2>/dev/null | grep -qxF "$name"; do
+            name="${date}_${base}${tag}${suffix}_v${v}.mp4"; v=$((v+1))
           done
-          rclone copyto "out/$REEL_ID.mp4" "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:$name"
+          rclone copyto "out/$REEL_ID.mp4" "gdrive,root_folder_id=$COMPLETED_FOLDER_ID:$folder/$name"
+          name="$folder/$name"
           echo "Saved to Google Drive: YNK_Reel_Assets/06_Completed_Reels/$name"
           echo "### Saved \`$name\` to [06_Completed_Reels](https://drive.google.com/drive/folders/$COMPLETED_FOLDER_ID)" >> "$GITHUB_STEP_SUMMARY"
 
