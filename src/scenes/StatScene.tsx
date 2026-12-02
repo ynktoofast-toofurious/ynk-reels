@@ -43,7 +43,7 @@ export const StatScene: React.FC<SceneProps<S>> = ({ scene, words, start, durati
           <circle cx={300} cy={300} r={r} stroke={C.accent} strokeWidth={34} fill="none" strokeLinecap="round" strokeDasharray={circ} strokeDashoffset={circ * (1 - (pct / 100) * p)} style={{ filter: "drop-shadow(0 0 18px rgba(251,191,36,0.5))" }} />
         </svg>
         <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
-          <div style={{ fontFamily: FONT_HEAD, fontWeight: 900, fontSize: scene.value.length <= 5 ? 190 : Math.floor((190 * 5) / scene.value.length), color: C.light, lineHeight: 1, whiteSpace: "nowrap" }}>{shown}</div>
+          <div style={{ fontFamily: FONT_HEAD, fontWeight: 900, fontSize: scene.value.length <= 5 ? 190 : Math.floor(680 / scene.value.length), color: C.light, lineHeight: 1, whiteSpace: "nowrap" }}>{shown}</div>
         </div>
       </div>
       <div style={{ textAlign: "center", fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 52, color: C.light, marginTop: 10, opacity: p }}>{scene.label}</div>

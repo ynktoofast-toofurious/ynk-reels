@@ -1,0 +1,97 @@
+{
+  "id": "data-engineering-society-fr",
+  "lang": "fr",
+  "article": {
+    "title": "Une société peut-elle survivre sans ingénierie des données ?",
+    "url": "https://ynk-techusa.com/latest/can-society-survive-without-data-engineering",
+    "type": "analysis",
+    "date": "2026-12-02"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Données et services publics",
+      "title": "Une société peut-elle survivre sans ingénierie des données ?",
+      "highlight": "sans ingénierie des données ?",
+      "icon": "icon_database_primary",
+      "source": "",
+      "narration": "Une société peut-elle survivre sans ingénierie des données ? Oui. Mais peut-elle offrir des services fiables à tous ? C'est une autre question."
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Qu'est-ce que l'ingénierie des données ?",
+      "body": "Les systèmes qui recueillent, vérifient, relient et protègent l'information dont dépendent les services publics.",
+      "icon": "icon_network_connect_primary",
+      "facts": null,
+      "source": "",
+      "narration": "D'abord, le contexte. L'ingénierie des données construit les systèmes qui recueillent, vérifient, relient et protègent l'information. Un parent a besoin d'un acte de naissance. Une infirmière doit savoir si les fournitures sont arrivées. L'IA peut aider, mais il faut d'abord établir les faits."
+    },
+    {
+      "id": "internet",
+      "type": "compare",
+      "title": "Utilisation d'Internet, 2026",
+      "left": { "value": "42 %", "label": "Région Afrique de l'UIT", "status": "observed" },
+      "right": { "value": "76 %", "label": "Monde", "status": "observed" },
+      "source": "UIT, Facts and Figures, nov. 2026",
+      "narration": "L'accès reste inégal. Selon l'UIT, 42 pour cent des habitants de sa région Afrique utilisent Internet, contre 76 pour cent dans le monde."
+    },
+    {
+      "id": "births",
+      "type": "bars",
+      "title": "Naissances enregistrées en RDC",
+      "unit": "% des enfants de moins de 5 ans",
+      "bars": [
+        { "label": "National", "value": 33.5, "display": "33,5 %", "status": "observed" },
+        { "label": "Urbain", "value": 55.4, "display": "55,4 %", "status": "observed" },
+        { "label": "Rural", "value": 24.3, "display": "24,3 %", "status": "observed" }
+      ],
+      "note": "Enquête 2023-2024, avant les services en ligne",
+      "source": "EDS-RDC III 2023-2024 [03]",
+      "narration": "En RDC, seulement 33,5 pour cent des enfants de moins de cinq ans sont enregistrés à la naissance. 55,4 pour cent en ville, mais 24,3 pour cent en milieu rural."
+    },
+    {
+      "id": "ebola",
+      "type": "compare",
+      "title": "Financement d'Ebola : suivre l'argent",
+      "left": { "value": "962 M$", "label": "Décaissés aux partenaires", "status": "observed" },
+      "right": { "value": "220 M$", "label": "Déclarés reçus par les partenaires", "status": "observed" },
+      "source": "Africa CDC, 15 oct. 2026 [04]",
+      "narration": "Pour Ebola, Africa CDC rapportait 962 millions de dollars décaissés aux partenaires. Ceux-ci déclaraient en avoir reçu 220 millions. C'est un déficit de visibilité, pas une preuve de vol."
+    },
+    {
+      "id": "carbon",
+      "type": "stat",
+      "value": "19,47 M$",
+      "label": "versés à la RDC pour des émissions réduites et vérifiées",
+      "icon": "icon_coin_primary",
+      "evidence": "observed",
+      "secondary": { "value": "3,89 Mt", "label": "d'émissions réduites au Mai-Ndombe" },
+      "source": "Banque mondiale, juin 2025 [06]",
+      "narration": "À l'inverse, une preuve vérifiée peut débloquer un paiement : 19,47 millions de dollars versés à la RDC pour 3,89 millions de tonnes d'émissions réduites au Mai-Ndombe."
+    },
+    {
+      "id": "outsourcing",
+      "type": "points",
+      "title": "Externaliser sans perdre la maîtrise",
+      "items": [
+        { "icon": "icon_magnifier_primary", "text": "Comprendre chaque traitement" },
+        { "icon": "icon_badge_check_primary", "text": "Vérifier les résultats" },
+        { "icon": "icon_arrow_cycle_primary", "text": "Corriger les erreurs" },
+        { "icon": "icon_arrow_right_primary", "text": "Pouvoir changer de fournisseur" }
+      ],
+      "source": "Analyse YNK Tech ; Banque mondiale ID4D [08]",
+      "narration": "Externaliser peut accélérer le travail. Mais l'institution doit pouvoir comprendre, vérifier, corriger, et changer de fournisseur. Sinon, l'expertise externe devient une fragilité."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "headline": "Lire l'analyse complète",
+      "url": "ynk-techusa.com",
+      "source": "",
+      "narration": "Lisez l'analyse complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus."
+    }
+  ]
+}

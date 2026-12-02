@@ -32,9 +32,12 @@ REPLACEMENTS = {
         (r"\bSIG\b", "S I G"),
         (r"\bSOC\b", "S O C"),
         (r"\bGRC\b", "G R C"),
+        (r"\bIA\b", "i a"),
+        (r"\bUIT\b", "U I T"),
         # noms propres
         (r"\bHelios\b", "Héliosse"),
         (r"\bBenguela\b", "Benguéla"),
+        (r"\bMa[iï]-Ndombe\b", "Maï Ndombé"),
     ],
 }
 
