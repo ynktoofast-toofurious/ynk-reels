@@ -1,6 +1,7 @@
 import React from "react";
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
 import { FullProps, Reel } from "./Reel";
+import { Demo, DemoProps, END_CARD_SECONDS } from "./demo/Demo";
 
 const FPS = 30;
 const TAIL_SECONDS = 0.8; // hold the end card a beat after the last word
@@ -23,6 +24,7 @@ const calculateMetadata: CalculateMetadataFunction<FullProps> = async ({ props }
 };
 
 export const Root: React.FC = () => (
+  <>
   <Composition
     id="Reel"
     component={Reel}
@@ -33,4 +35,16 @@ export const Root: React.FC = () => (
     defaultProps={{ reelId: "lobito-corridor", showCaptions: true, music: null, musicVolume: 0.12 } as FullProps}
     calculateMetadata={calculateMetadata}
   />
+  {/* Silent 16:9 product demo: npx remotion render src/index.ts Demo out/start-project-demo.mp4 */}
+  <Composition
+    id="Demo"
+    component={Demo}
+    width={1920}
+    height={1080}
+    fps={FPS}
+    durationInFrames={FPS * 60}
+    defaultProps={{ demoId: "start-project", seconds: 62.8, url: "ynk-techusa.com/start-project" } as DemoProps}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil((props.seconds + END_CARD_SECONDS) * FPS) })}
+  />
+  </>
 );
