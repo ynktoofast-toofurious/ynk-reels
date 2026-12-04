@@ -1,0 +1,112 @@
+{
+  "id": "ebola-funding",
+  "article": {
+    "title": "Ebola funding and frontline delivery: following the evidence",
+    "url": "https://ynk-techusa.com/latest/ebola-funding-frontline-delivery-evidence",
+    "type": "study",
+    "date": "2026-11-24"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Ebola in the DRC",
+      "title": "Billions pledged. Did it reach the front line?",
+      "highlight": "reach the front line?",
+      "icon": "icon_health_shield_primary",
+      "source": "",
+      "narration": "Donors pledged about 2.9 billion dollars to fight Ebola in Congo. But did the money reach the front line?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "Ebola is back in Congo",
+      "body": "An outbreak declared in May 2026 triggered a large international response. Money moves from donors, to agencies, to partners, to clinics.",
+      "icon": "icon_health_shield_primary",
+      "facts": [
+        {
+          "value": "May 2026",
+          "label": "outbreak declared"
+        }
+      ],
+      "narration": "Some background. Ebola is a deadly virus spread through contact with bodily fluids. An outbreak was declared in Congo in May 2026, and donors responded with pledges, cash and supplies. But that money passes through many hands, from donors to agencies to local partners, before it reaches a clinic.",
+      "source": "WHO"
+    },
+    {
+      "id": "scale",
+      "type": "stat",
+      "value": "11.6k",
+      "label": "confirmed Ebola cases in the DRC",
+      "icon": "icon_health_shield_primary",
+      "evidence": "observed",
+      "secondary": {
+        "value": "5,678",
+        "label": "deaths reported (WHO, Nov 17, 2026)"
+      },
+      "source": "WHO bulletin, Nov 17, 2026",
+      "narration": "Since May, WHO has counted 11,613 confirmed cases and 5,678 deaths."
+    },
+    {
+      "id": "gap",
+      "type": "compare",
+      "title": "October reporting view",
+      "left": {
+        "value": "$962M",
+        "label": "Paid to implementing partners",
+        "status": "observed"
+      },
+      "right": {
+        "value": "$220M",
+        "label": "Covered by partner reports",
+        "status": "observed"
+      },
+      "source": "Africa CDC, Oct 2026",
+      "narration": "In October, Africa CDC said 962 million dollars had been paid to partners. Partner reports covered only 220 million. The rest is a reporting gap, not proof of theft."
+    },
+    {
+      "id": "community",
+      "type": "stat",
+      "value": "62.8%",
+      "label": "of recent deaths happened in communities",
+      "icon": "icon_users_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "WHO; 452 of 720 reported deaths",
+      "narration": "And 62.8 percent of recent deaths happened in communities, not treatment centers. Access to care is still uneven."
+    },
+    {
+      "id": "trail",
+      "type": "timeline",
+      "title": "Follow each dollar",
+      "steps": [
+        {
+          "label": "Pledge",
+          "text": "Announced contribution"
+        },
+        {
+          "label": "Disbursement",
+          "text": "Payment to a partner"
+        },
+        {
+          "label": "Expenditure",
+          "text": "Resources actually used"
+        },
+        {
+          "label": "Frontline",
+          "text": "Dated receipt where care happens"
+        }
+      ],
+      "source": "YNK Tech study",
+      "narration": "The fix is to follow each dollar: from pledge, to disbursement, to expenditure, to a dated receipt at the frontline."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full study on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full study",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

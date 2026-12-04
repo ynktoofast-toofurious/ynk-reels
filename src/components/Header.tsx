@@ -2,15 +2,17 @@ import React from "react";
 import { Img, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { brandFile, C, FONT_BODY, FONT_HEAD, SAFE } from "../brand";
 import { rise, useEnter } from "./anim";
+import { useT } from "../i18n";
 
-const fmtDate = (iso: string) => {
+const fmtDate = (iso: string, locale: string) => {
   const d = new Date(`${iso}T12:00:00Z`);
-  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString(locale, { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 };
 
 /** Logo lockup + content-type label (label_content_type_*.svg style) + top progress line. */
 export const Header: React.FC<{ type: string; date: string }> = ({ type, date }) => {
   const frame = useCurrentFrame();
+  const T = useT();
   const { durationInFrames } = useVideoConfig();
   const p = useEnter(2, 20);
   const isStudy = type === "study";
@@ -41,9 +43,9 @@ export const Header: React.FC<{ type: string; date: string }> = ({ type, date })
             background: "rgba(11,17,32,0.7)",
           }}
         >
-          <span style={{ fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: chipColor }}>{type.toUpperCase()}</span>
+          <span style={{ fontFamily: FONT_HEAD, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: chipColor }}>{T.types[type] ?? type.toUpperCase()}</span>
           <span style={{ width: 2, height: 26, background: C.muted, opacity: 0.6 }} />
-          <span style={{ fontFamily: FONT_BODY, fontWeight: 500, fontSize: 24, color: C.light }}>{fmtDate(date)}</span>
+          <span style={{ fontFamily: FONT_BODY, fontWeight: 500, fontSize: 24, color: C.light }}>{fmtDate(date, T.locale)}</span>
         </div>
       </div>
     </>

@@ -1,0 +1,93 @@
+{
+  "id": "technical-work-ai",
+  "article": {
+    "title": "Why Technical Work Still Matters in the Age of AI",
+    "url": "https://ynk-techusa.com/latest/why-technical-work-still-matters",
+    "type": "analysis",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "AI and work",
+      "title": "AI can write the code. Who owns the system?",
+      "highlight": "Who owns the system?",
+      "icon": "icon_ai_chip_primary",
+      "source": "",
+      "narration": "AI can draft a data pipeline or summarize a security alert. But who owns the system when it breaks?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "Automating tasks is not erasing jobs",
+      "body": "AI tools draft code, reports and charts. The real question is which tasks change, and which responsibilities still need people.",
+      "icon": "icon_ai_chip_primary",
+      "facts": null,
+      "narration": "Here's the backstory. AI tools can now write code, draft reports and generate charts in seconds. That has many people asking whether technical jobs will disappear. But a job is a bundle of tasks, plus responsibility for the result. Automating a task is not the same as eliminating the job.",
+      "source": ""
+    },
+    {
+      "id": "exposure",
+      "type": "stat",
+      "value": "~25%",
+      "label": "of workers have some GenAI exposure",
+      "icon": "icon_users_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "ILO",
+      "narration": "The ILO finds roughly 25 percent of workers worldwide have some exposure to generative AI. Exposure means tasks change, not that jobs disappear."
+    },
+    {
+      "id": "divide",
+      "type": "compare",
+      "title": "GenAI exposure by income",
+      "left": {
+        "value": "31%",
+        "label": "of jobs in high-income countries",
+        "status": "observed"
+      },
+      "right": {
+        "value": "12.5%",
+        "label": "of jobs in low-income countries",
+        "status": "observed"
+      },
+      "source": "ILO",
+      "narration": "Exposure is around 31 percent of jobs in high-income countries, and about 12.5 percent in low-income ones. That gap reflects the digital divide, not immunity."
+    },
+    {
+      "id": "teams",
+      "type": "points",
+      "title": "Why teams still need people",
+      "items": [
+        {
+          "icon": "icon_database_primary",
+          "text": "Pipelines that recover from failures"
+        },
+        {
+          "icon": "icon_lock_primary",
+          "text": "Security judgment during incidents"
+        },
+        {
+          "icon": "icon_factory_primary",
+          "text": "Field maintenance and safety sign-off"
+        },
+        {
+          "icon": "icon_badge_check_primary",
+          "text": "Integration, testing and oversight"
+        }
+      ],
+      "source": "YNK Tech analysis",
+      "narration": "Real systems still need people: pipelines that recover from failures, security calls under pressure, safety sign-off in the field. AI speeds up some steps, and adds more checking elsewhere."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

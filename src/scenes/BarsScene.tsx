@@ -47,7 +47,7 @@ export const BarsScene: React.FC<SceneProps<S>> = ({ scene, words, start, durati
             const color = b.status === "committed" ? C.accent : b.status === "scenario" ? C.muted : C.primary;
             return (
               <div key={i} style={{ width: 200, display: "flex", flexDirection: "column", alignItems: "center" }}>
-                <div style={{ fontFamily: FONT_HEAD, fontWeight: 900, fontSize: 60, color: b.status === "projected" ? C.secondary : C.light, opacity: p, marginBottom: 12 }}>
+                <div style={{ fontFamily: FONT_HEAD, fontWeight: 900, fontSize: 60, color: b.status === "projected" ? C.secondary : C.light, opacity: p, marginBottom: 12, whiteSpace: "nowrap" }}>
                   {b.display}
                 </div>
                 <div style={{ width: "100%", height: h, opacity: p > 0.01 ? 1 : 0, borderRadius: "12px 12px 0 0", boxShadow: p > 0 ? `0 0 30px rgba(41,181,232,0.35)` : "none", ...fill(b.status), borderColor: color }} />

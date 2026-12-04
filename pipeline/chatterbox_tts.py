@@ -23,6 +23,8 @@ import re
 import time
 from pathlib import Path
 
+from pronounce import spoken
+
 ROOT = Path(__file__).resolve().parent.parent
 SENTENCE_GAP = 0.18
 SCENE_GAP = 0.40
@@ -51,16 +53,22 @@ def main() -> None:
         torch.load = lambda *a, **k: _load(*a, **{**k, "map_location": k.get("map_location") or torch.device("cpu")})
         torch.set_num_threads(max(1, torch.get_num_threads()))
 
-    from chatterbox.tts import ChatterboxTTS
-
     folder = ROOT / "public" / "reels" / args.reel
     reel = json.loads((folder / "reel.json").read_text(encoding="utf-8"))
+    lang = reel.get("lang", "en")
+    if lang == "en":
+        from chatterbox.tts import ChatterboxTTS as Model
+        extra = {}
+    else:
+        # Same voice cloning, speaking another language (French, Spanish, ...)
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS as Model
+        extra = {"language_id": lang}
     if not args.sample.exists():
         raise SystemExit(f"Voice sample not found: {args.sample}")
 
     t0 = time.time()
     print(f"Loading Chatterbox on {device}...", flush=True)
-    model = ChatterboxTTS.from_pretrained(device=device)
+    model = Model.from_pretrained(device=device)
     sr = model.sr
     torch.manual_seed(args.seed)
 
@@ -74,7 +82,7 @@ def main() -> None:
     pieces = [silence(0.25)]
     for scene in reel["scenes"]:
         for sent in sentences(scene["narration"]):
-            wav = model.generate(sent, exaggeration=args.exaggeration, cfg_weight=args.cfg_weight, **prompt)
+            wav = model.generate(spoken(sent, lang), exaggeration=args.exaggeration, cfg_weight=args.cfg_weight, **prompt, **extra)
             pieces += [wav.detach().cpu(), silence(SENTENCE_GAP)]
         pieces.append(silence(SCENE_GAP))
         print(f"  {scene['id']}: done ({time.time() - t0:.0f}s elapsed)", flush=True)

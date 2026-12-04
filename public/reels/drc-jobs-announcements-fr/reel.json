@@ -1,0 +1,116 @@
+{
+  "id": "drc-jobs-announcements-fr",
+  "article": {
+    "title": "Des annonces de développement aux emplois congolais",
+    "url": "https://ynk-techusa.com/latest/from-development-announcements-to-congolese-jobs",
+    "type": "study",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Suivi du développement",
+      "title": "Une annonce n'est pas un emploi.",
+      "highlight": "pas un emploi.",
+      "icon": "icon_document_report_primary",
+      "source": "",
+      "narration": "Chaque semaine apporte une nouvelle annonce de développement pour le Congo. Mais une stratégie ou un accord signé n'est pas un emploi."
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Un flux constant de promesses",
+      "body": "Administration numérique, logistique de Lobito, énergie, finance forestière, santé numérique. Quelles annonces deviennent des contrats et des salaires ?",
+      "icon": "icon_document_report_primary",
+      "facts": null,
+      "narration": "D'abord, un peu de contexte. Le gouvernement congolais et ses partenaires annoncent régulièrement de grands programmes : administration numérique, transport et énergie le long du corridor de Lobito, finance forestière et santé numérique. Ces annonces promettent souvent des emplois. Mais entre un communiqué et un salaire, il y a de nombreuses étapes, et chacune peut bloquer.",
+      "source": ""
+    },
+    {
+      "id": "chain",
+      "type": "timeline",
+      "title": "De la politique au salaire",
+      "steps": [
+        {
+          "label": "Politique",
+          "text": "Stratégie ou annonce"
+        },
+        {
+          "label": "Budget",
+          "text": "Fonds réellement décaissés"
+        },
+        {
+          "label": "Contrat",
+          "text": "Marché attribué"
+        },
+        {
+          "label": "Embauche",
+          "text": "Offres d'employeurs nommés"
+        },
+        {
+          "label": "Rétention",
+          "text": "Des emplois locaux durables"
+        }
+      ],
+      "source": "Suivi du développement YNK Tech",
+      "narration": "Nous suivons donc une chaîne de preuves : la politique, puis le budget, puis un contrat, puis l'embauche, et enfin la rétention."
+    },
+    {
+      "id": "areas",
+      "type": "points",
+      "title": "D'où pourraient venir les emplois tech",
+      "items": [
+        {
+          "icon": "icon_database_primary",
+          "text": "Administration numérique et données publiques"
+        },
+        {
+          "icon": "icon_rail_freight_primary",
+          "text": "Transport et logistique de Lobito"
+        },
+        {
+          "icon": "icon_factory_primary",
+          "text": "Modernisation de l'énergie et des mines"
+        },
+        {
+          "icon": "icon_globe_primary",
+          "text": "Suivi de la finance forestière"
+        },
+        {
+          "icon": "icon_health_shield_primary",
+          "text": "Systèmes de santé numérique"
+        }
+      ],
+      "source": "Ministère du Numérique de la RDC ; suivi YNK",
+      "narration": "Les postes pourraient être réels. Des architectes de solutions pour l'administration numérique, des ingénieurs SCADA et SIG pour le transport et les mines, de la télédétection pour la finance forestière, et des spécialistes des données pour la santé numérique."
+    },
+    {
+      "id": "proof",
+      "type": "compare",
+      "title": "Ce qui compte comme un emploi",
+      "left": {
+        "value": "Promesse",
+        "label": "Stratégies et promesses de formation",
+        "status": "committed"
+      },
+      "right": {
+        "value": "Salaire",
+        "label": "Contrats, offres, emplois maintenus",
+        "status": "observed"
+      },
+      "source": "Suivi du développement YNK Tech",
+      "narration": "Mais ce sont des hypothèses tant qu'il n'y a pas de preuve. Une promesse de formation sans résultats mesurés ne crée pas d'emplois. Et un rapport d'embauche manquant est une lacune de données, pas la preuve que personne n'a été embauché."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Lisez l'étude complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus.",
+      "headline": "Lire l'étude complète",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ],
+  "lang": "fr"
+}

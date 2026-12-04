@@ -1,0 +1,99 @@
+{
+  "id": "faa-ground-stop",
+  "article": {
+    "title": "FAA Ground Stop 2026: What Failed, What Protected Flights, and What Remains Unproven",
+    "url": "https://ynk-techusa.com/latest/faa-ground-stop-2026",
+    "type": "analysis",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Aviation technology",
+      "title": "The day U.S. flights stopped.",
+      "highlight": "flights stopped.",
+      "icon": "icon_badge_warning_accent",
+      "source": "",
+      "narration": "On November 13, the U.S. stopped every departing flight nationwide. Not because radar failed everywhere, but because one network became unstable."
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "How U.S. air traffic stays connected",
+      "body": "Controllers rely on a telecom network linking radar sites, radio sites and 22 regional control centers across the country.",
+      "icon": "icon_network_connect_primary",
+      "facts": [
+        {
+          "value": "22",
+          "label": "en-route control centers"
+        }
+      ],
+      "narration": "First, some context. Air traffic controllers guide planes using radar and radio. Those signals travel over a telecom network that links radar sites, radio sites, and 22 regional control centers across the country. If that shared network becomes unstable, many centers feel it at once.",
+      "source": "FAA"
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "title": "November 13, Eastern time",
+      "steps": [
+        {
+          "label": "3:30 PM",
+          "text": "Data floods a legacy telecom network"
+        },
+        {
+          "label": "17 of 22",
+          "text": "Centers see unstable radar and radio"
+        },
+        {
+          "label": "3,500",
+          "text": "Airborne planes land safely"
+        },
+        {
+          "label": "8:15 PM",
+          "text": "System stable, flights resume"
+        }
+      ],
+      "evidence": "observed",
+      "source": "FAA statement",
+      "narration": "At 3:30 PM, data flooded a legacy telecom network. 17 of 22 en-route centers saw unstable radar and radio. About 3,500 planes already in the air landed safely. By 8:15 PM, the system was stable."
+    },
+    {
+      "id": "cancellations",
+      "type": "stat",
+      "value": "12.5k",
+      "label": "flights canceled Nov 13, not all due to the stop",
+      "icon": "icon_badge_cross_alert",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "FAA",
+      "narration": "About 12,500 flights were canceled that day, but the FAA warns that not every cancellation came from the ground stop."
+    },
+    {
+      "id": "score",
+      "type": "compare",
+      "title": "Two outcomes, scored separately",
+      "left": {
+        "value": "Safe",
+        "label": "Pilots and controllers kept aircraft safe",
+        "status": "observed"
+      },
+      "right": {
+        "value": "Unstable",
+        "label": "The network did not stay reliable",
+        "status": "observed"
+      },
+      "source": "YNK Tech analysis",
+      "narration": "So score two things separately. The safety response worked. The network didn't. There's no sign of a cyberattack, but the exact fault isn't confirmed yet."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

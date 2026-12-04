@@ -1,6 +1,6 @@
 # YNK Reels
 
-Turn a **ynk-techusa.com article** plus **your voiceover** into a branded 9:16 reel (about 60 seconds) for Instagram, TikTok and YouTube Shorts.
+Turn a **ynk-techusa.com article** plus **your voiceover** into a branded 9:16 reel (about 75 to 90 seconds) for Instagram, TikTok and YouTube Shorts.
 
 **Two ways to run it:**
 - **In the cloud (laptop can be off):** paste an article link into GitHub Actions and the finished reel lands in Google Drive, `YNK_Reel_Assets/06_Completed_Reels`. See [Run it in the cloud](#run-it-in-the-cloud).
@@ -12,7 +12,7 @@ article URL ──► 1. fetch ──► 2. script (Claude) ──► 3. your cl
                     out/<reel>.mp4 ◄── 5. render (Remotion) ◄── 4. captions (Whisper)
 ```
 
-Everything visual comes from the YNK brand kit (`public/brand/`, copied from `YNK_Reel_Assets`): navy grid background, cyan glows, logo lockup, icons, evidence tags (Observed / Projected / Committed / Scenario), Montserrat headings and Inter body text, 12px corners. Scene types: **hook, stat, bars, compare, timeline, points, cta**. Charts and timelines animate on the exact word you say each number.
+Everything visual comes from the YNK brand kit (`public/brand/`, copied from `YNK_Reel_Assets`): navy grid background, cyan glows, logo lockup, icons, evidence tags (Observed / Projected / Committed / Scenario), Montserrat headings and Inter body text, 12px corners. Scene types: **hook, context (the backstory), stat, bars, compare, timeline, points, cta**. Every reel opens with a hook, then a backstory scene that sets up the topic before any numbers. Charts and timelines animate on the exact word you say each number.
 
 A finished example is included: `public/reels/lobito-corridor/` (from the study *The Lobito Corridor: From Mineral Exports to Economic Transformation*). It uses a **placeholder AI voice** until you record yours.
 
@@ -84,7 +84,7 @@ Writes `article.json`. (The site is a React app, so this reads the article's pub
 
 ```powershell
 $env:ANTHROPIC_API_KEY = "sk-ant-..."     # from console.anthropic.com
-python pipeline\write_script.py --reel glp1-budget --seconds 60
+python pipeline\write_script.py --reel glp1-budget --seconds 80
 ```
 
 Writes `reel.json`: 5 to 7 scenes, each with the **narration** you will say and the **on-screen** numbers, labels, icons and evidence tags. It prints the narration so you can read it over.
@@ -231,7 +231,17 @@ scripts/render.mjs     npm run render -- <reel-id>
 
 ## Tips
 
-- Keep narration to about 150 to 165 words for a 60-second reel.
+- Keep narration to about 200 to 230 words for an 80-second reel, with 40 to 60 of them in the backstory scene.
+- The website and brand are spoken letter by letter ("Y N K Tech USA dot com") while captions keep the normal spelling. Add more names to `pipeline/pronounce.py` if the voice says something wrong.
 - Text stays inside the platform safe zone (220 px from the top, 380 px from the bottom), so likes, comments and the caption bar never cover it.
 - Bar and stat animations trigger when you say the number, so say numbers that appear on screen ("265,000" on screen, "265,000" spoken).
 - To restyle, edit `src/brand.ts` and the scene components; Remotion Studio hot-reloads as you save.
+
+## French reels
+
+Add `"lang": "fr"` to a reel.json (see `public/reels/*-fr/`). Then:
+
+- On-screen labels, dates and the end card switch to French (`src/i18n.ts`).
+- `placeholder_tts.py` uses the French Kokoro voice `ff_siwis`.
+- `chatterbox_tts.py` clones your voice in French with Chatterbox Multilingual (same voice sample).
+- Pronunciation fixes for French live in `pipeline/pronounce.py` (e.g. "i grec ène ka Tech U S A point com").

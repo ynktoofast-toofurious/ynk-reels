@@ -1,0 +1,115 @@
+{
+  "id": "drc-jobs-announcements",
+  "article": {
+    "title": "From Development Announcements to Congolese Jobs",
+    "url": "https://ynk-techusa.com/latest/from-development-announcements-to-congolese-jobs",
+    "type": "study",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Development monitor",
+      "title": "An announcement is not a job.",
+      "highlight": "not a job.",
+      "icon": "icon_document_report_primary",
+      "source": "",
+      "narration": "Every week brings a new development announcement for Congo. But a strategy or a signed deal is not a job."
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "A steady flow of development promises",
+      "body": "Digital government, Lobito logistics, energy, forest finance, digital health. Which announcements become funded contracts and local payrolls?",
+      "icon": "icon_document_report_primary",
+      "facts": null,
+      "narration": "First, some context. Congo's government and its partners regularly announce big programs: digital government, transport and energy along the Lobito corridor, forest finance, and digital health. These announcements often imply new jobs. But between a press release and a paycheck there are many steps, and each one can stall.",
+      "source": ""
+    },
+    {
+      "id": "chain",
+      "type": "timeline",
+      "title": "From policy to payroll",
+      "steps": [
+        {
+          "label": "Policy",
+          "text": "Strategy or announcement"
+        },
+        {
+          "label": "Budget",
+          "text": "Funding actually disbursed"
+        },
+        {
+          "label": "Contract",
+          "text": "Procurement awarded"
+        },
+        {
+          "label": "Hiring",
+          "text": "Named employer vacancies"
+        },
+        {
+          "label": "Retention",
+          "text": "Local jobs that last"
+        }
+      ],
+      "source": "YNK Tech development monitor",
+      "narration": "So we track a chain of evidence: policy, then budget, then a contract, then hiring, and finally retention."
+    },
+    {
+      "id": "areas",
+      "type": "points",
+      "title": "Where tech jobs could come from",
+      "items": [
+        {
+          "icon": "icon_database_primary",
+          "text": "Digital government and public data"
+        },
+        {
+          "icon": "icon_rail_freight_primary",
+          "text": "Transport and Lobito logistics"
+        },
+        {
+          "icon": "icon_factory_primary",
+          "text": "Energy and mining modernization"
+        },
+        {
+          "icon": "icon_globe_primary",
+          "text": "Forest finance monitoring"
+        },
+        {
+          "icon": "icon_health_shield_primary",
+          "text": "Digital health systems"
+        }
+      ],
+      "source": "DRC Digital Economy Ministry; YNK monitor",
+      "narration": "The roles could be real. Solution architects for digital government, SCADA and GIS engineers for transport and mining, remote sensing for forest finance, and data specialists for digital health."
+    },
+    {
+      "id": "proof",
+      "type": "compare",
+      "title": "What counts as a job",
+      "left": {
+        "value": "Pledge",
+        "label": "Strategy text and training promises",
+        "status": "committed"
+      },
+      "right": {
+        "value": "Payroll",
+        "label": "Contracts, vacancies, retained jobs",
+        "status": "observed"
+      },
+      "source": "YNK Tech development monitor",
+      "narration": "But they're hypotheses until there's proof. A training pledge without outcome data isn't jobs created. And a missing hiring report is an evidence gap, not proof that no one was hired."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full study on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full study",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

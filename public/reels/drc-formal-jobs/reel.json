@@ -1,0 +1,114 @@
+{
+  "id": "drc-formal-jobs",
+  "article": {
+    "title": "Growth Without Enough Formal Jobs: The DRC Employment Link",
+    "url": "https://ynk-techusa.com/latest/growth-without-enough-formal-jobs",
+    "type": "study",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "DRC jobs",
+      "title": "Mining powers the economy. So where are the jobs?",
+      "highlight": "where are the jobs?",
+      "icon": "icon_mineral_ore_primary",
+      "source": "",
+      "narration": "Mining is more than a third of Congo's economy. So why does it employ so few people?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "Congo's economy runs on mining",
+      "body": "Mining drives a large share of the DRC's output. The question is whether that wealth turns into formal, paid jobs for Congolese workers.",
+      "icon": "icon_mineral_ore_primary",
+      "facts": null,
+      "narration": "Here's the backstory. The Democratic Republic of Congo produces huge volumes of copper and cobalt, the metals behind batteries and power grids. Mining brings investment and export revenue. But mines are capital intensive: lots of machines, relatively few workers. So does that growth create formal jobs?",
+      "source": ""
+    },
+    {
+      "id": "gap",
+      "type": "compare",
+      "title": "Output vs. jobs",
+      "left": {
+        "value": "36.6%",
+        "label": "Mining share of GDP",
+        "status": "observed"
+      },
+      "right": {
+        "value": "2.5%",
+        "label": "Mining share of employment",
+        "status": "observed"
+      },
+      "source": "World Bank DRC Economic Update, Oct 2026",
+      "narration": "The World Bank puts mining at about 36.6 percent of GDP, but just 2.5 percent of total employment."
+    },
+    {
+      "id": "informal",
+      "type": "stat",
+      "value": "~90%",
+      "label": "of DRC employment is informal",
+      "icon": "icon_users_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "World Bank DRC Economic Update, Oct 2026",
+      "narration": "And around 90 percent of all work is informal. High output alone doesn't create broad, paid jobs."
+    },
+    {
+      "id": "mechanisms",
+      "type": "points",
+      "title": "Three mechanisms to test",
+      "items": [
+        {
+          "icon": "icon_network_connect_primary",
+          "text": "Value chains: is maintenance, software and logistics bought locally?"
+        },
+        {
+          "icon": "icon_briefcase_primary",
+          "text": "Firm growth: can local suppliers get finance and skills?"
+        },
+        {
+          "icon": "icon_clock_primary",
+          "text": "Maturity: construction jobs vs. permanent roles"
+        }
+      ],
+      "source": "YNK Tech study",
+      "narration": "The study tests three mechanisms. Are maintenance, software and logistics bought locally? Can Congolese suppliers access finance and skilled staff? And are temporary construction jobs confused with permanent ones?"
+    },
+    {
+      "id": "next",
+      "type": "timeline",
+      "title": "Follow the money to the paycheck",
+      "steps": [
+        {
+          "label": "Funding",
+          "text": "Money actually disbursed"
+        },
+        {
+          "label": "Procurement",
+          "text": "Contracts and local suppliers"
+        },
+        {
+          "label": "Hiring",
+          "text": "Technical workers on payroll"
+        },
+        {
+          "label": "Retention",
+          "text": "Jobs that last"
+        }
+      ],
+      "source": "YNK Tech study",
+      "narration": "The next test follows each project from funding, to procurement, to hiring, to retention, and counts technical jobs per million dollars disbursed."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full study on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full study",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

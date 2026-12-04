@@ -1,0 +1,105 @@
+{
+  "id": "drc-hiring",
+  "article": {
+    "title": "Who Is Hiring in the DRC, and What Is Still Missing?",
+    "url": "https://ynk-techusa.com/latest/who-is-hiring-in-the-drc",
+    "type": "analysis",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "DRC hiring signals",
+      "title": "Who is actually hiring tech talent in the DRC?",
+      "highlight": "hiring tech talent",
+      "icon": "icon_magnifier_primary",
+      "source": "",
+      "narration": "Who is actually hiring tech talent in Congo? We audited dated job listings in Kinshasa and beyond."
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "Kinshasa's hidden job market",
+      "body": "Many DRC tech roles are filled through networks, contractors and project partners, so public job ads show only part of the picture.",
+      "icon": "icon_users_primary",
+      "facts": null,
+      "narration": "First, some context. In Congo, many tech jobs never appear on a public job board. Large employers recruit through networks, contractors and project partners. So job ads show only part of the picture. Still, dated listings are a useful signal of which skills employers want right now.",
+      "source": ""
+    },
+    {
+      "id": "roles",
+      "type": "points",
+      "title": "Roles found, November 2026",
+      "items": [
+        {
+          "icon": "icon_network_connect_primary",
+          "text": "SOC team leader, Helios Towers"
+        },
+        {
+          "icon": "icon_lock_primary",
+          "text": "Cyber GRC specialist, Vodacom"
+        },
+        {
+          "icon": "icon_route_corridor_primary",
+          "text": "Supply chain planning, WFP"
+        },
+        {
+          "icon": "icon_factory_primary",
+          "text": "Lead electrical engineer, WSP"
+        },
+        {
+          "icon": "icon_ai_chip_primary",
+          "text": "Software and data roles, Kinshasa"
+        }
+      ],
+      "source": "Employer and job-board listings, Nov 2026",
+      "narration": "We found security operations at Helios Towers, cyber compliance at Vodacom, supply chain planning at WFP, electrical engineering at WSP, and software and data roles in Kinshasa."
+    },
+    {
+      "id": "caveats",
+      "type": "stat",
+      "value": "10",
+      "label": "positions verified on Nov 16, 2026",
+      "icon": "icon_badge_check_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "YNK Tech vacancy audit",
+      "narration": "That's 10 positions, verified on November 16. But several depend on donor funding, and some target expatriates. A vacancy is a demand signal, not proof that someone was hired."
+    },
+    {
+      "id": "protocol",
+      "type": "timeline",
+      "title": "A repeatable audit",
+      "steps": [
+        {
+          "label": "Collect",
+          "text": "Listings every week"
+        },
+        {
+          "label": "Deduplicate",
+          "text": "By employer, title and URL"
+        },
+        {
+          "label": "Classify",
+          "text": "Skills, pay, residency rules"
+        },
+        {
+          "label": "Track",
+          "text": "Which roles stay open or close"
+        }
+      ],
+      "source": "YNK Tech vacancy audit",
+      "narration": "The fix is a repeatable audit. Collect listings weekly, deduplicate them, classify skills and residency rules, and track which roles close."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

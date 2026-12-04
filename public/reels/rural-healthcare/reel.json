@@ -1,0 +1,147 @@
+{
+  "id": "rural-healthcare",
+  "article": {
+    "title": "America's $50 Billion Rural Healthcare Test: From State Awards to Verifiable Patient Outcomes",
+    "url": "https://ynk-techusa.com/latest/america-rural-healthcare-investment",
+    "type": "analysis",
+    "date": "2026-11-14"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Rural healthcare",
+      "title": "$50 billion for rural care. Where's the money?",
+      "highlight": "Where's the money?",
+      "icon": "icon_health_shield_primary",
+      "source": "",
+      "narration": "America is putting 50 billion dollars into rural healthcare. But an award isn't care. So where is the money actually going?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "Rural America's care gap",
+      "body": "About 66 million Americans live in rural areas, and Medicaid covers one in four rural adults. A new federal program aims to transform their care.",
+      "icon": "icon_users_primary",
+      "facts": [
+        {
+          "value": "66M",
+          "label": "rural Americans"
+        },
+        {
+          "value": "1 in 4",
+          "label": "rural adults on Medicaid"
+        },
+        {
+          "value": "2032",
+          "label": "deadline to spend the funds"
+        }
+      ],
+      "narration": "Some background. About 66 million Americans live in rural areas, and Medicaid covers one in four rural adults. The new Rural Health Transformation Program sends federal money to states, which then award grants and contracts. Every dollar has to be spent by 2032.",
+      "source": "KFF; CMS"
+    },
+    {
+      "id": "awards",
+      "type": "stat",
+      "value": "$20B",
+      "label": "awarded so far, of a $50B five-year program",
+      "icon": "icon_bank_institution_primary",
+      "evidence": "committed",
+      "secondary": null,
+      "source": "CMS Rural Health Transformation Program",
+      "narration": "So far, CMS has awarded 20 billion dollars: 10 billion for 2026 and 10 billion for 2027, out of a five-year, 50 billion dollar program."
+    },
+    {
+      "id": "obligated",
+      "type": "bars",
+      "title": "First-year awards legally committed",
+      "unit": "% obligated by July 31, 2026",
+      "bars": [
+        {
+          "label": "All states",
+          "value": 40,
+          "display": "~40%",
+          "status": "observed"
+        },
+        {
+          "label": "Texas",
+          "value": 18.94,
+          "display": "18.9%",
+          "status": "observed"
+        },
+        {
+          "label": "N. Carolina",
+          "value": 78.74,
+          "display": "78.7%",
+          "status": "observed"
+        }
+      ],
+      "note": "Obligated means committed, not spent",
+      "source": "CMS award and obligation data",
+      "narration": "By July, about 40 percent of first-year money nationally was legally committed. Texas: just 18.9 percent. North Carolina: 78.7."
+    },
+    {
+      "id": "texas",
+      "type": "points",
+      "title": "Texas draft plan, year two",
+      "items": [
+        {
+          "icon": "icon_users_primary",
+          "text": "Workforce: $106.9M"
+        },
+        {
+          "icon": "icon_ai_chip_primary",
+          "text": "AI and telehealth: $37.5M"
+        },
+        {
+          "icon": "icon_chat_primary",
+          "text": "Patient portals: $37.5M"
+        },
+        {
+          "icon": "icon_lock_primary",
+          "text": "Cybersecurity and unified care: $25M"
+        }
+      ],
+      "source": "Texas HHSC draft budget, Aug 31, 2026",
+      "narration": "Texas's draft plan puts 106.9 million dollars into workforce, 37.5 million into AI and telehealth, 37.5 million into patient portals, and 25 million into cybersecurity. Planned, not yet spent."
+    },
+    {
+      "id": "checkpoints",
+      "type": "timeline",
+      "title": "Five checkpoints to verify",
+      "steps": [
+        {
+          "label": "Award",
+          "text": "Federal money announced"
+        },
+        {
+          "label": "Obligation",
+          "text": "Legally committed by the state"
+        },
+        {
+          "label": "Payment",
+          "text": "Cash reaches recipients"
+        },
+        {
+          "label": "Service",
+          "text": "Rural patients served"
+        },
+        {
+          "label": "Outcome",
+          "text": "Measured health results"
+        }
+      ],
+      "source": "YNK Tech analysis",
+      "narration": "The real test follows five checkpoints: award, obligation, payment, service delivered, and finally, patient outcomes."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

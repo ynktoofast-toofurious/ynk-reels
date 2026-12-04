@@ -1,0 +1,113 @@
+{
+  "id": "ebola-funding-fr",
+  "article": {
+    "title": "Financement d’Ebola et services de terrain : suivre les preuves",
+    "url": "https://ynk-techusa.com/latest/ebola-funding-frontline-delivery-evidence",
+    "type": "study",
+    "date": "2026-11-24"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Ebola en RDC",
+      "title": "Des milliards promis. Ont-ils atteint le terrain ?",
+      "highlight": "atteint le terrain ?",
+      "icon": "icon_health_shield_primary",
+      "source": "",
+      "narration": "Les bailleurs ont promis environ 2,9 milliards de dollars pour lutter contre Ebola au Congo. Mais cet argent a-t-il atteint le terrain ?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Ebola est de retour au Congo",
+      "body": "Une épidémie déclarée en mai 2026 a déclenché une vaste réponse internationale. L'argent passe des bailleurs aux agences, aux partenaires, puis aux centres de santé.",
+      "icon": "icon_health_shield_primary",
+      "facts": [
+        {
+          "value": "Mai 2026",
+          "label": "épidémie déclarée"
+        }
+      ],
+      "narration": "Un peu de contexte. Ebola est un virus mortel qui se transmet par contact avec les fluides corporels. Une épidémie a été déclarée au Congo en mai 2026, et les bailleurs ont répondu par des promesses, des fonds et du matériel. Mais cet argent passe par de nombreuses mains, des bailleurs aux agences puis aux partenaires locaux, avant d'atteindre un centre de santé.",
+      "source": "OMS"
+    },
+    {
+      "id": "scale",
+      "type": "stat",
+      "value": "11 613",
+      "label": "cas confirmés d'Ebola en RDC",
+      "icon": "icon_health_shield_primary",
+      "evidence": "observed",
+      "secondary": {
+        "value": "5678",
+        "label": "décès signalés (OMS, 17 nov. 2026)"
+      },
+      "source": "Bulletin de l'OMS, 17 nov. 2026",
+      "narration": "Depuis mai, l'OMS a recensé 11 613 cas confirmés et 5678 décès."
+    },
+    {
+      "id": "gap",
+      "type": "compare",
+      "title": "Rapports d'octobre",
+      "left": {
+        "value": "962 M$",
+        "label": "Versés aux partenaires",
+        "status": "observed"
+      },
+      "right": {
+        "value": "220 M$",
+        "label": "Couverts par leurs rapports",
+        "status": "observed"
+      },
+      "source": "Africa CDC, oct. 2026",
+      "narration": "En octobre, Africa CDC indiquait que 962 millions de dollars avaient été versés aux partenaires. Leurs rapports ne couvraient que 220 millions. Le reste est une lacune de rapport, pas une preuve de vol."
+    },
+    {
+      "id": "community",
+      "type": "stat",
+      "value": "62,8 %",
+      "label": "des décès récents ont eu lieu dans la communauté",
+      "icon": "icon_users_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "OMS ; 452 décès sur 720",
+      "narration": "Et 62,8 pour cent des décès récents ont eu lieu dans la communauté, pas dans les centres de traitement. L'accès aux soins reste inégal."
+    },
+    {
+      "id": "trail",
+      "type": "timeline",
+      "title": "Suivre chaque dollar",
+      "steps": [
+        {
+          "label": "Promesse",
+          "text": "Contribution annoncée"
+        },
+        {
+          "label": "Décaissement",
+          "text": "Paiement à un partenaire"
+        },
+        {
+          "label": "Dépense",
+          "text": "Ressources réellement utilisées"
+        },
+        {
+          "label": "Terrain",
+          "text": "Reçu daté là où l'on soigne"
+        }
+      ],
+      "source": "Étude YNK Tech",
+      "narration": "La solution : suivre chaque dollar, de la promesse au décaissement, à la dépense, jusqu'à un reçu daté sur le terrain."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Lisez l'étude complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus.",
+      "headline": "Lire l'étude complète",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ],
+  "lang": "fr"
+}

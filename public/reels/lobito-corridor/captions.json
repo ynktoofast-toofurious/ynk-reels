@@ -1,7 +1,7 @@
 {
   "engine": "tts-timing",
   "audio": "narration.wav",
-  "duration": 68.903,
+  "duration": 87.581,
   "scenes": [
     {
       "id": "hook",
@@ -11,46 +11,53 @@
       "to": 10.033
     },
     {
-      "id": "history",
+      "id": "context",
       "start": 10.183,
-      "end": 23.279,
+      "end": 27.342,
       "from": 10.033,
-      "to": 23.709
+      "to": 27.772
+    },
+    {
+      "id": "history",
+      "start": 27.922,
+      "end": 41.018,
+      "from": 27.772,
+      "to": 41.448
     },
     {
       "id": "freight",
-      "start": 23.859,
-      "end": 34.118,
-      "from": 23.709,
-      "to": 34.548
+      "start": 41.598,
+      "end": 51.857,
+      "from": 41.448,
+      "to": 52.287
     },
     {
       "id": "money",
-      "start": 34.698,
-      "end": 43.814,
-      "from": 34.548,
-      "to": 44.244
+      "start": 52.437,
+      "end": 61.553,
+      "from": 52.287,
+      "to": 61.983
     },
     {
       "id": "economy",
-      "start": 44.394,
-      "end": 54.119,
-      "from": 44.244,
-      "to": 54.549
+      "start": 62.133,
+      "end": 71.858,
+      "from": 61.983,
+      "to": 72.288
     },
     {
       "id": "value",
-      "start": 54.699,
-      "end": 63.05,
-      "from": 54.549,
-      "to": 63.48
+      "start": 72.438,
+      "end": 80.789,
+      "from": 72.288,
+      "to": 81.219
     },
     {
       "id": "cta",
-      "start": 63.63,
-      "end": 68.323,
-      "from": 63.48,
-      "to": 68.903
+      "start": 81.369,
+      "end": 87.001,
+      "from": 81.219,
+      "to": 87.581
     }
   ],
   "words": [
@@ -193,796 +200,1096 @@
       "end": 9.603
     },
     {
+      "text": "First,",
+      "scene": "context",
+      "start": 10.183,
+      "end": 10.56
+    },
+    {
+      "text": "the",
+      "scene": "context",
+      "start": 10.56,
+      "end": 10.829
+    },
+    {
+      "text": "backstory.",
+      "scene": "context",
+      "start": 10.829,
+      "end": 11.421
+    },
+    {
+      "text": "The",
+      "scene": "context",
+      "start": 11.601,
+      "end": 11.863
+    },
+    {
+      "text": "Lobito",
+      "scene": "context",
+      "start": 11.863,
+      "end": 12.283
+    },
+    {
+      "text": "Corridor",
+      "scene": "context",
+      "start": 12.283,
+      "end": 12.808
+    },
+    {
+      "text": "is",
+      "scene": "context",
+      "start": 12.808,
+      "end": 13.018
+    },
+    {
+      "text": "a",
+      "scene": "context",
+      "start": 13.018,
+      "end": 13.176
+    },
+    {
+      "text": "rail",
+      "scene": "context",
+      "start": 13.176,
+      "end": 13.491
+    },
+    {
+      "text": "and",
+      "scene": "context",
+      "start": 13.491,
+      "end": 13.753
+    },
+    {
+      "text": "port",
+      "scene": "context",
+      "start": 13.753,
+      "end": 14.068
+    },
+    {
+      "text": "route",
+      "scene": "context",
+      "start": 14.068,
+      "end": 14.436
+    },
+    {
+      "text": "that",
+      "scene": "context",
+      "start": 14.436,
+      "end": 14.75
+    },
+    {
+      "text": "links",
+      "scene": "context",
+      "start": 14.75,
+      "end": 15.118
+    },
+    {
+      "text": "the",
+      "scene": "context",
+      "start": 15.118,
+      "end": 15.38
+    },
+    {
+      "text": "Copperbelt,",
+      "scene": "context",
+      "start": 15.38,
+      "end": 16.01
+    },
+    {
+      "text": "in",
+      "scene": "context",
+      "start": 16.01,
+      "end": 16.22
+    },
+    {
+      "text": "Congo",
+      "scene": "context",
+      "start": 16.22,
+      "end": 16.588
+    },
+    {
+      "text": "and",
+      "scene": "context",
+      "start": 16.588,
+      "end": 16.85
+    },
+    {
+      "text": "Zambia,",
+      "scene": "context",
+      "start": 16.85,
+      "end": 17.27
+    },
+    {
+      "text": "to",
+      "scene": "context",
+      "start": 17.27,
+      "end": 17.48
+    },
+    {
+      "text": "the",
+      "scene": "context",
+      "start": 17.48,
+      "end": 17.742
+    },
+    {
+      "text": "port",
+      "scene": "context",
+      "start": 17.742,
+      "end": 18.057
+    },
+    {
+      "text": "of",
+      "scene": "context",
+      "start": 18.057,
+      "end": 18.267
+    },
+    {
+      "text": "Lobito",
+      "scene": "context",
+      "start": 18.267,
+      "end": 18.687
+    },
+    {
+      "text": "on",
+      "scene": "context",
+      "start": 18.687,
+      "end": 18.897
+    },
+    {
+      "text": "Angola's",
+      "scene": "context",
+      "start": 18.897,
+      "end": 19.37
+    },
+    {
+      "text": "Atlantic",
+      "scene": "context",
+      "start": 19.37,
+      "end": 19.895
+    },
+    {
+      "text": "coast.",
+      "scene": "context",
+      "start": 19.895,
+      "end": 20.262
+    },
+    {
+      "text": "Other",
+      "scene": "context",
+      "start": 20.442,
+      "end": 20.791
+    },
+    {
+      "text": "routes",
+      "scene": "context",
+      "start": 20.791,
+      "end": 21.19
+    },
+    {
+      "text": "run",
+      "scene": "context",
+      "start": 21.19,
+      "end": 21.439
+    },
+    {
+      "text": "east",
+      "scene": "context",
+      "start": 21.439,
+      "end": 21.738
+    },
+    {
+      "text": "and",
+      "scene": "context",
+      "start": 21.738,
+      "end": 21.988
+    },
+    {
+      "text": "south,",
+      "scene": "context",
+      "start": 21.988,
+      "end": 22.337
+    },
+    {
+      "text": "to",
+      "scene": "context",
+      "start": 22.337,
+      "end": 22.536
+    },
+    {
+      "text": "ports",
+      "scene": "context",
+      "start": 22.536,
+      "end": 22.885
+    },
+    {
+      "text": "like",
+      "scene": "context",
+      "start": 22.885,
+      "end": 23.184
+    },
+    {
+      "text": "Durban,",
+      "scene": "context",
+      "start": 23.184,
+      "end": 23.583
+    },
+    {
+      "text": "Beira",
+      "scene": "context",
+      "start": 23.583,
+      "end": 23.932
+    },
+    {
+      "text": "and",
+      "scene": "context",
+      "start": 23.932,
+      "end": 24.181
+    },
+    {
+      "text": "Dar",
+      "scene": "context",
+      "start": 24.181,
+      "end": 24.431
+    },
+    {
+      "text": "es",
+      "scene": "context",
+      "start": 24.431,
+      "end": 24.63
+    },
+    {
+      "text": "Salaam.",
+      "scene": "context",
+      "start": 24.63,
+      "end": 25.029
+    },
+    {
+      "text": "Lobito",
+      "scene": "context",
+      "start": 25.209,
+      "end": 25.615
+    },
+    {
+      "text": "promises",
+      "scene": "context",
+      "start": 25.615,
+      "end": 26.123
+    },
+    {
+      "text": "a",
+      "scene": "context",
+      "start": 26.123,
+      "end": 26.276
+    },
+    {
+      "text": "shorter",
+      "scene": "context",
+      "start": 26.276,
+      "end": 26.733
+    },
+    {
+      "text": "path",
+      "scene": "context",
+      "start": 26.733,
+      "end": 27.037
+    },
+    {
+      "text": "west.",
+      "scene": "context",
+      "start": 27.037,
+      "end": 27.342
+    },
+    {
       "text": "The",
       "scene": "history",
-      "start": 10.183,
-      "end": 10.474
+      "start": 27.922,
+      "end": 28.213
     },
     {
       "text": "Benguela",
       "scene": "history",
-      "start": 10.474,
-      "end": 11.057
+      "start": 28.213,
+      "end": 28.795
     },
     {
       "text": "Railway",
       "scene": "history",
-      "start": 11.057,
-      "end": 11.581
+      "start": 28.795,
+      "end": 29.319
     },
     {
       "text": "first",
       "scene": "history",
-      "start": 11.581,
-      "end": 11.988
+      "start": 29.319,
+      "end": 29.727
     },
     {
       "text": "linked",
       "scene": "history",
-      "start": 11.988,
-      "end": 12.454
+      "start": 29.727,
+      "end": 30.193
     },
     {
       "text": "the",
       "scene": "history",
-      "start": 12.454,
-      "end": 12.745
+      "start": 30.193,
+      "end": 30.484
     },
     {
       "text": "Atlantic",
       "scene": "history",
-      "start": 12.745,
-      "end": 13.328
+      "start": 30.484,
+      "end": 31.066
     },
     {
       "text": "to",
       "scene": "history",
-      "start": 13.328,
-      "end": 13.561
+      "start": 31.066,
+      "end": 31.299
     },
     {
       "text": "the",
       "scene": "history",
-      "start": 13.561,
-      "end": 13.852
+      "start": 31.299,
+      "end": 31.59
     },
     {
       "text": "Copperbelt",
       "scene": "history",
-      "start": 13.852,
-      "end": 14.551
+      "start": 31.59,
+      "end": 32.289
     },
     {
       "text": "in",
       "scene": "history",
-      "start": 14.551,
-      "end": 14.784
+      "start": 32.289,
+      "end": 32.522
     },
     {
       "text": "1931.",
       "scene": "history",
-      "start": 14.784,
-      "end": 15.133
+      "start": 32.522,
+      "end": 32.871
     },
     {
       "text": "Cargo",
       "scene": "history",
-      "start": 15.313,
-      "end": 15.759
+      "start": 33.051,
+      "end": 33.497
     },
     {
       "text": "peaked",
       "scene": "history",
-      "start": 15.759,
-      "end": 16.268
+      "start": 33.497,
+      "end": 34.007
     },
     {
       "text": "in",
       "scene": "history",
-      "start": 16.268,
-      "end": 16.523
+      "start": 34.007,
+      "end": 34.261
     },
     {
       "text": "1973,",
       "scene": "history",
-      "start": 16.523,
-      "end": 16.905
+      "start": 34.261,
+      "end": 34.644
     },
     {
       "text": "then",
       "scene": "history",
-      "start": 16.905,
-      "end": 17.288
+      "start": 34.644,
+      "end": 35.026
     },
     {
       "text": "Angola's",
       "scene": "history",
-      "start": 17.288,
-      "end": 17.861
+      "start": 35.026,
+      "end": 35.599
     },
     {
       "text": "civil",
       "scene": "history",
-      "start": 17.861,
-      "end": 18.307
+      "start": 35.599,
+      "end": 36.045
     },
     {
       "text": "war",
       "scene": "history",
-      "start": 18.307,
-      "end": 18.625
+      "start": 36.045,
+      "end": 36.364
     },
     {
       "text": "wrecked",
       "scene": "history",
-      "start": 18.625,
-      "end": 19.198
+      "start": 36.364,
+      "end": 36.937
     },
     {
       "text": "the",
       "scene": "history",
-      "start": 19.198,
-      "end": 19.517
+      "start": 36.937,
+      "end": 37.256
     },
     {
       "text": "line.",
       "scene": "history",
-      "start": 19.517,
-      "end": 19.899
+      "start": 37.256,
+      "end": 37.638
     },
     {
       "text": "A",
       "scene": "history",
-      "start": 20.079,
-      "end": 20.279
+      "start": 37.818,
+      "end": 38.018
     },
     {
       "text": "new",
       "scene": "history",
-      "start": 20.279,
-      "end": 20.612
+      "start": 38.018,
+      "end": 38.351
     },
     {
       "text": "freight",
       "scene": "history",
-      "start": 20.612,
-      "end": 21.212
+      "start": 38.351,
+      "end": 38.951
     },
     {
       "text": "concession",
       "scene": "history",
-      "start": 21.212,
-      "end": 22.012
+      "start": 38.951,
+      "end": 39.751
     },
     {
       "text": "started",
       "scene": "history",
-      "start": 22.012,
-      "end": 22.612
+      "start": 39.751,
+      "end": 40.351
     },
     {
       "text": "in",
       "scene": "history",
-      "start": 22.612,
-      "end": 22.879
+      "start": 40.351,
+      "end": 40.618
     },
     {
       "text": "2024.",
       "scene": "history",
-      "start": 22.879,
-      "end": 23.279
+      "start": 40.618,
+      "end": 41.018
     },
     {
       "text": "Since",
       "scene": "freight",
-      "start": 23.859,
-      "end": 24.428
+      "start": 41.598,
+      "end": 42.167
     },
     {
       "text": "then,",
       "scene": "freight",
-      "start": 24.428,
-      "end": 24.916
+      "start": 42.167,
+      "end": 42.655
     },
     {
       "text": "freight",
       "scene": "freight",
-      "start": 24.916,
-      "end": 25.647
+      "start": 42.655,
+      "end": 43.386
     },
     {
       "text": "jumped",
       "scene": "freight",
-      "start": 25.647,
-      "end": 26.297
+      "start": 43.386,
+      "end": 44.036
     },
     {
       "text": "from",
       "scene": "freight",
-      "start": 26.297,
-      "end": 26.785
+      "start": 44.036,
+      "end": 44.524
     },
     {
       "text": "96,000",
       "scene": "freight",
-      "start": 26.785,
-      "end": 27.354
+      "start": 44.524,
+      "end": 45.093
     },
     {
       "text": "tonnes",
       "scene": "freight",
-      "start": 27.354,
-      "end": 28.004
+      "start": 45.093,
+      "end": 45.743
     },
     {
       "text": "to",
       "scene": "freight",
-      "start": 28.004,
-      "end": 28.329
+      "start": 45.743,
+      "end": 46.068
     },
     {
       "text": "265,000.",
       "scene": "freight",
-      "start": 28.329,
-      "end": 28.979
+      "start": 46.068,
+      "end": 46.718
     },
     {
       "text": "The",
       "scene": "freight",
-      "start": 29.159,
-      "end": 29.456
+      "start": 46.898,
+      "end": 47.195
     },
     {
       "text": "operator",
       "scene": "freight",
-      "start": 29.456,
-      "end": 30.05
+      "start": 47.195,
+      "end": 47.789
     },
     {
       "text": "forecasts",
       "scene": "freight",
-      "start": 30.05,
-      "end": 30.703
+      "start": 47.789,
+      "end": 48.442
     },
     {
       "text": "400,000",
       "scene": "freight",
-      "start": 30.703,
-      "end": 31.178
+      "start": 48.442,
+      "end": 48.917
     },
     {
       "text": "this",
       "scene": "freight",
-      "start": 31.178,
-      "end": 31.534
+      "start": 48.917,
+      "end": 49.273
     },
     {
       "text": "year.",
       "scene": "freight",
-      "start": 31.534,
-      "end": 31.89
+      "start": 49.273,
+      "end": 49.629
     },
     {
       "text": "That's",
       "scene": "freight",
-      "start": 32.07,
-      "end": 32.357
+      "start": 49.809,
+      "end": 50.096
     },
     {
       "text": "still",
       "scene": "freight",
-      "start": 32.357,
-      "end": 32.643
+      "start": 50.096,
+      "end": 50.382
     },
     {
       "text": "under",
       "scene": "freight",
-      "start": 32.643,
-      "end": 32.93
+      "start": 50.382,
+      "end": 50.669
     },
     {
       "text": "9",
       "scene": "freight",
-      "start": 32.93,
-      "end": 33.053
+      "start": 50.669,
+      "end": 50.792
     },
     {
       "text": "percent",
       "scene": "freight",
-      "start": 33.053,
-      "end": 33.422
+      "start": 50.792,
+      "end": 51.161
     },
     {
       "text": "of",
       "scene": "freight",
-      "start": 33.422,
-      "end": 33.586
+      "start": 51.161,
+      "end": 51.325
     },
     {
       "text": "the",
       "scene": "freight",
-      "start": 33.586,
-      "end": 33.79
+      "start": 51.325,
+      "end": 51.529
     },
     {
       "text": "target.",
       "scene": "freight",
-      "start": 33.79,
-      "end": 34.118
+      "start": 51.529,
+      "end": 51.857
     },
     {
       "text": "The",
       "scene": "money",
-      "start": 34.698,
-      "end": 34.919
+      "start": 52.437,
+      "end": 52.658
     },
     {
       "text": "bigger",
       "scene": "money",
-      "start": 34.919,
-      "end": 35.272
+      "start": 52.658,
+      "end": 53.011
     },
     {
       "text": "gap",
       "scene": "money",
-      "start": 35.272,
-      "end": 35.492
+      "start": 53.011,
+      "end": 53.231
     },
     {
       "text": "is",
       "scene": "money",
-      "start": 35.492,
-      "end": 35.669
+      "start": 53.231,
+      "end": 53.408
     },
     {
       "text": "money.",
       "scene": "money",
-      "start": 35.669,
-      "end": 35.978
+      "start": 53.408,
+      "end": 53.717
     },
     {
       "text": "Total",
       "scene": "money",
-      "start": 36.158,
-      "end": 36.529
+      "start": 53.897,
+      "end": 54.268
     },
     {
       "text": "investment",
       "scene": "money",
-      "start": 36.529,
-      "end": 37.165
+      "start": 54.268,
+      "end": 54.904
     },
     {
       "text": "is",
       "scene": "money",
-      "start": 37.165,
-      "end": 37.377
+      "start": 54.904,
+      "end": 55.116
     },
     {
       "text": "estimated",
       "scene": "money",
-      "start": 37.377,
-      "end": 37.961
+      "start": 55.116,
+      "end": 55.699
     },
     {
       "text": "at",
       "scene": "money",
-      "start": 37.961,
-      "end": 38.173
+      "start": 55.699,
+      "end": 55.911
     },
     {
       "text": "6",
       "scene": "money",
-      "start": 38.173,
-      "end": 38.332
+      "start": 55.911,
+      "end": 56.07
     },
     {
       "text": "to",
       "scene": "money",
-      "start": 38.332,
-      "end": 38.544
+      "start": 56.07,
+      "end": 56.282
     },
     {
       "text": "8",
       "scene": "money",
-      "start": 38.544,
-      "end": 38.703
+      "start": 56.282,
+      "end": 56.441
     },
     {
       "text": "billion",
       "scene": "money",
-      "start": 38.703,
-      "end": 39.18
+      "start": 56.441,
+      "end": 56.918
     },
     {
       "text": "dollars.",
       "scene": "money",
-      "start": 39.18,
-      "end": 39.657
+      "start": 56.918,
+      "end": 57.395
     },
     {
       "text": "Committed",
       "scene": "money",
-      "start": 39.837,
-      "end": 40.346
+      "start": 57.575,
+      "end": 58.084
     },
     {
       "text": "financing",
       "scene": "money",
-      "start": 40.346,
-      "end": 40.856
+      "start": 58.084,
+      "end": 58.594
     },
     {
       "text": "for",
       "scene": "money",
-      "start": 40.856,
-      "end": 41.087
+      "start": 58.594,
+      "end": 58.825
     },
     {
       "text": "the",
       "scene": "money",
-      "start": 41.087,
-      "end": 41.319
+      "start": 58.825,
+      "end": 59.057
     },
     {
       "text": "Angolan",
       "scene": "money",
-      "start": 41.319,
-      "end": 41.735
+      "start": 59.057,
+      "end": 59.473
     },
     {
       "text": "line?",
       "scene": "money",
-      "start": 41.735,
-      "end": 42.013
+      "start": 59.473,
+      "end": 59.751
     },
     {
       "text": "753",
       "scene": "money",
-      "start": 42.193,
-      "end": 42.772
+      "start": 59.931,
+      "end": 60.51
     },
     {
       "text": "million.",
       "scene": "money",
-      "start": 42.772,
-      "end": 43.814
+      "start": 60.51,
+      "end": 61.553
     },
     {
       "text": "Minerals",
       "scene": "economy",
-      "start": 44.394,
-      "end": 44.947
+      "start": 62.133,
+      "end": 62.685
     },
     {
       "text": "make",
       "scene": "economy",
-      "start": 44.947,
-      "end": 45.278
+      "start": 62.685,
+      "end": 63.017
     },
     {
       "text": "up",
       "scene": "economy",
-      "start": 45.278,
-      "end": 45.499
+      "start": 63.017,
+      "end": 63.238
     },
     {
       "text": "about",
       "scene": "economy",
-      "start": 45.499,
-      "end": 45.886
+      "start": 63.238,
+      "end": 63.625
     },
     {
       "text": "95",
       "scene": "economy",
-      "start": 45.886,
-      "end": 46.107
+      "start": 63.625,
+      "end": 63.846
     },
     {
       "text": "percent",
       "scene": "economy",
-      "start": 46.107,
-      "end": 46.604
+      "start": 63.846,
+      "end": 64.343
     },
     {
       "text": "of",
       "scene": "economy",
-      "start": 46.604,
-      "end": 46.826
+      "start": 64.343,
+      "end": 64.564
     },
     {
       "text": "Congo's",
       "scene": "economy",
-      "start": 46.826,
-      "end": 47.268
+      "start": 64.564,
+      "end": 65.006
     },
     {
       "text": "exports.",
       "scene": "economy",
-      "start": 47.268,
-      "end": 47.765
+      "start": 65.006,
+      "end": 65.503
     },
     {
       "text": "But",
       "scene": "economy",
-      "start": 47.945,
-      "end": 48.183
+      "start": 65.683,
+      "end": 65.921
     },
     {
       "text": "it",
       "scene": "economy",
-      "start": 48.183,
-      "end": 48.373
+      "start": 65.921,
+      "end": 66.111
     },
     {
       "text": "already",
       "scene": "economy",
-      "start": 48.373,
-      "end": 48.801
+      "start": 66.111,
+      "end": 66.539
     },
     {
       "text": "refines",
       "scene": "economy",
-      "start": 48.801,
-      "end": 49.229
+      "start": 66.539,
+      "end": 66.967
     },
     {
       "text": "a",
       "scene": "economy",
-      "start": 49.229,
-      "end": 49.371
+      "start": 66.967,
+      "end": 67.109
     },
     {
       "text": "lot.",
       "scene": "economy",
-      "start": 49.371,
-      "end": 49.609
+      "start": 67.109,
+      "end": 67.347
     },
     {
       "text": "Refined",
       "scene": "economy",
-      "start": 49.789,
-      "end": 50.511
+      "start": 67.527,
+      "end": 68.249
     },
     {
       "text": "copper",
       "scene": "economy",
-      "start": 50.511,
-      "end": 51.152
+      "start": 68.249,
+      "end": 68.89
     },
     {
       "text": "output",
       "scene": "economy",
-      "start": 51.152,
-      "end": 51.794
+      "start": 68.89,
+      "end": 69.532
     },
     {
       "text": "rose",
       "scene": "economy",
-      "start": 51.794,
-      "end": 52.275
+      "start": 69.532,
+      "end": 70.013
     },
     {
       "text": "18",
       "scene": "economy",
-      "start": 52.275,
-      "end": 52.595
+      "start": 70.013,
+      "end": 70.334
     },
     {
       "text": "percent",
       "scene": "economy",
-      "start": 52.595,
-      "end": 53.317
+      "start": 70.334,
+      "end": 71.056
     },
     {
       "text": "in",
       "scene": "economy",
-      "start": 53.317,
-      "end": 53.638
+      "start": 71.056,
+      "end": 71.377
     },
     {
       "text": "2024.",
       "scene": "economy",
-      "start": 53.638,
-      "end": 54.119
+      "start": 71.377,
+      "end": 71.858
     },
     {
       "text": "So",
       "scene": "value",
-      "start": 54.699,
-      "end": 54.884
+      "start": 72.438,
+      "end": 72.623
     },
     {
       "text": "cheaper",
       "scene": "value",
-      "start": 54.884,
-      "end": 55.301
+      "start": 72.623,
+      "end": 73.04
     },
     {
       "text": "freight",
       "scene": "value",
-      "start": 55.301,
-      "end": 55.718
+      "start": 73.04,
+      "end": 73.456
     },
     {
       "text": "alone",
       "scene": "value",
-      "start": 55.718,
-      "end": 56.042
+      "start": 73.456,
+      "end": 73.78
     },
     {
       "text": "won't",
       "scene": "value",
-      "start": 56.042,
-      "end": 56.32
+      "start": 73.78,
+      "end": 74.058
     },
     {
       "text": "build",
       "scene": "value",
-      "start": 56.32,
-      "end": 56.644
+      "start": 74.058,
+      "end": 74.382
     },
     {
       "text": "factories.",
       "scene": "value",
-      "start": 56.644,
-      "end": 57.153
+      "start": 74.382,
+      "end": 74.891
     },
     {
       "text": "The",
       "scene": "value",
-      "start": 57.333,
-      "end": 57.625
+      "start": 75.071,
+      "end": 75.363
     },
     {
       "text": "real",
       "scene": "value",
-      "start": 57.625,
-      "end": 57.975
+      "start": 75.363,
+      "end": 75.713
     },
     {
       "text": "test",
       "scene": "value",
-      "start": 57.975,
-      "end": 58.325
+      "start": 75.713,
+      "end": 76.063
     },
     {
       "text": "is",
       "scene": "value",
-      "start": 58.325,
-      "end": 58.558
+      "start": 76.063,
+      "end": 76.296
     },
     {
       "text": "local",
       "scene": "value",
-      "start": 58.558,
-      "end": 58.966
+      "start": 76.296,
+      "end": 76.705
     },
     {
       "text": "value:",
       "scene": "value",
-      "start": 58.966,
-      "end": 59.375
+      "start": 76.705,
+      "end": 77.113
     },
     {
       "text": "processing,",
       "scene": "value",
-      "start": 59.375,
-      "end": 60.075
+      "start": 77.113,
+      "end": 77.813
     },
     {
       "text": "logistics",
       "scene": "value",
-      "start": 60.075,
-      "end": 60.717
+      "start": 77.813,
+      "end": 78.455
     },
     {
       "text": "jobs,",
       "scene": "value",
-      "start": 60.717,
-      "end": 61.067
+      "start": 78.455,
+      "end": 78.805
     },
     {
       "text": "cold",
       "scene": "value",
-      "start": 61.067,
-      "end": 61.417
+      "start": 78.805,
+      "end": 79.155
     },
     {
       "text": "chains,",
       "scene": "value",
-      "start": 61.417,
-      "end": 61.883
+      "start": 79.155,
+      "end": 79.622
     },
     {
       "text": "power,",
       "scene": "value",
-      "start": 61.883,
-      "end": 62.292
+      "start": 79.622,
+      "end": 80.03
     },
     {
       "text": "and",
       "scene": "value",
-      "start": 62.292,
-      "end": 62.583
+      "start": 80.03,
+      "end": 80.322
     },
     {
       "text": "skills.",
       "scene": "value",
-      "start": 62.583,
-      "end": 63.05
+      "start": 80.322,
+      "end": 80.789
     },
     {
       "text": "Read",
       "scene": "cta",
-      "start": 63.63,
-      "end": 63.991
+      "start": 81.369,
+      "end": 81.802
     },
     {
       "text": "the",
       "scene": "cta",
-      "start": 63.991,
-      "end": 64.292
+      "start": 81.802,
+      "end": 82.163
     },
     {
       "text": "full",
       "scene": "cta",
-      "start": 64.292,
-      "end": 64.653
+      "start": 82.163,
+      "end": 82.596
     },
     {
       "text": "study",
       "scene": "cta",
-      "start": 64.653,
-      "end": 65.074
+      "start": 82.596,
+      "end": 83.102
     },
     {
       "text": "on",
       "scene": "cta",
-      "start": 65.074,
-      "end": 65.315
+      "start": 83.102,
+      "end": 83.391
     },
     {
       "text": "ynk-techusa.com,",
       "scene": "cta",
-      "start": 65.315,
-      "end": 66.217
+      "start": 83.391,
+      "end": 84.474
     },
     {
       "text": "and",
       "scene": "cta",
-      "start": 66.217,
-      "end": 66.518
+      "start": 84.474,
+      "end": 84.835
     },
     {
       "text": "follow",
       "scene": "cta",
-      "start": 66.518,
-      "end": 66.999
+      "start": 84.835,
+      "end": 85.412
     },
     {
       "text": "YNK",
       "scene": "cta",
-      "start": 66.999,
-      "end": 67.3
+      "start": 85.412,
+      "end": 85.774
     },
     {
       "text": "Tech",
       "scene": "cta",
-      "start": 67.3,
-      "end": 67.661
+      "start": 85.774,
+      "end": 86.207
     },
     {
       "text": "for",
       "scene": "cta",
-      "start": 67.661,
-      "end": 67.962
+      "start": 86.207,
+      "end": 86.568
     },
     {
       "text": "more.",
       "scene": "cta",
-      "start": 67.962,
-      "end": 68.323
+      "start": 86.568,
+      "end": 87.001
     }
   ]
 }

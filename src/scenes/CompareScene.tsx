@@ -5,6 +5,7 @@ import type { CompareScene as S } from "../types";
 import { cueFrame, leadingNumber, rise, useEnter, usePop } from "../components/anim";
 import { EvidenceTag } from "../components/EvidenceTag";
 import { SceneProps, Stage, Title } from "./common";
+import { useT } from "../i18n";
 
 const Side: React.FC<{ side: S["left"]; delay: number; big?: boolean }> = ({ side, delay }) => {
   const p = useEnter(delay, 20);
@@ -23,8 +24,10 @@ const Side: React.FC<{ side: S["left"]; delay: number; big?: boolean }> = ({ sid
 
 /** comparison_frame_vs.svg, stacked for 9:16; the right side lands when its number is spoken. */
 export const CompareScene: React.FC<SceneProps<S>> = ({ scene, words, start, durationInFrames }) => {
+  const T = useT();
   const { fps } = useVideoConfig();
-  const leftCue = cueFrame(words, start, fps, leadingNumber(scene.left.value), 16);
+  // The first card is on screen right away; the second lands when its number is spoken.
+  const leftCue = Math.min(16, cueFrame(words, start, fps, leadingNumber(scene.left.value), 16));
   const rightCue = cueFrame(words, start, fps, leadingNumber(scene.right.value), Math.round(durationInFrames * 0.55), leftCue + 1);
   const vs = usePop(Math.min(leftCue, rightCue) + 10);
   return (
@@ -49,7 +52,7 @@ export const CompareScene: React.FC<SceneProps<S>> = ({ scene, words, start, dur
             transform: `scale(${vs})`,
           }}
         >
-          VS
+          {T.vs}
         </div>
       </div>
       <Side side={scene.right} delay={rightCue} />

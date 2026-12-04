@@ -1,0 +1,111 @@
+{
+  "id": "beyond-gdp",
+  "article": {
+    "title": "Beyond GDP growth: software investment and pharmaceutical spending",
+    "url": "https://ynk-techusa.com/latest/beyond-gdp-growth-software-investment-and-pharmaceutical-spending",
+    "type": "analysis",
+    "date": "2026-11-26"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "U.S. economy",
+      "title": "GDP is booming. Is anyone better off?",
+      "highlight": "better off?",
+      "icon": "icon_line_chart_primary",
+      "source": "",
+      "narration": "U.S. growth was just revised up, sharply. But does faster GDP mean better lives?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "What GDP does and doesn't measure",
+      "body": "GDP adds up consumption, investment, government spending and net exports. It tracks how much the economy produces, not how well people live.",
+      "icon": "icon_scale_balance_primary",
+      "facts": null,
+      "narration": "First, the backstory. GDP adds up what households consume, what businesses invest, what government spends, and net exports. Each quarter, it's revised as better data arrives. It's the headline number for the economy, but it measures output, not whether people end up better off.",
+      "source": ""
+    },
+    {
+      "id": "gdp",
+      "type": "compare",
+      "title": "Q3 2026 real GDP, annualized",
+      "left": {
+        "value": "3.4%",
+        "label": "First estimate",
+        "status": "observed"
+      },
+      "right": {
+        "value": "4.3%",
+        "label": "Revised, November 2026",
+        "status": "observed"
+      },
+      "source": "BEA, Nov 25, 2026",
+      "narration": "The first estimate for third-quarter GDP was 3.4 percent annualized. The revision: 4.3 percent."
+    },
+    {
+      "id": "software",
+      "type": "bars",
+      "title": "Software investment growth",
+      "unit": "% annualized, real",
+      "bars": [
+        {
+          "label": "Median",
+          "value": 11.8,
+          "display": "11.8%",
+          "status": "observed"
+        },
+        {
+          "label": "Q3 2026",
+          "value": 22.3,
+          "display": "22.3%",
+          "status": "observed"
+        }
+      ],
+      "note": "Median of 47 quarters, 2015-2026. Not proof of AI payoff",
+      "source": "BEA / FRED",
+      "narration": "Software investment, which usually grows about 11.8 percent, jumped 22.3 percent. A surge, but not proof of profits or an AI payoff."
+    },
+    {
+      "id": "pharma",
+      "type": "stat",
+      "value": "+48%",
+      "label": "real pharmaceutical consumption, 2015-2025",
+      "icon": "icon_health_shield_primary",
+      "evidence": "observed",
+      "secondary": {
+        "value": "$467B",
+        "label": "U.S. retail prescription spending, 2024"
+      },
+      "source": "BEA / FRED; CMS",
+      "narration": "Real spending on pharmaceuticals rose 48 percent from 2015 to 2025. Retail prescriptions hit 467 billion dollars in 2024."
+    },
+    {
+      "id": "pay",
+      "type": "compare",
+      "title": "Productivity vs. pay, Q3",
+      "left": {
+        "value": "+3.6%",
+        "label": "Productivity (annualized)",
+        "status": "observed"
+      },
+      "right": {
+        "value": "+1.1%",
+        "label": "Real hourly compensation",
+        "status": "observed"
+      },
+      "source": "BLS preliminary, Nov 2026",
+      "narration": "And productivity rose 3.6 percent, while real hourly pay rose just 1.1. Growth on paper still has to show up for workers and patients."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Read the full analysis on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "Read the full analysis",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

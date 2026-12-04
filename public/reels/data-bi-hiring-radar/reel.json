@@ -1,0 +1,103 @@
+{
+  "id": "data-bi-hiring-radar",
+  "article": {
+    "title": "Data and BI Hiring Radar: 9 Opportunities and How to Prepare",
+    "url": "https://ynk-techusa.com/latest/data-and-bi-hiring-radar",
+    "type": "analysis",
+    "date": "2026-11-30"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Data & BI hiring radar",
+      "title": "9 data & BI jobs open now",
+      "highlight": "open now",
+      "icon": "icon_briefcase_primary",
+      "source": "",
+      "narration": "Nine data and BI jobs are open right now, in the U.S., Europe and South Africa. Here's what you need to know."
+    },
+    {
+      "id": "skills",
+      "type": "stat",
+      "value": "9/9",
+      "label": "postings mention SQL and Python",
+      "icon": "icon_bar_chart_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "YNK Tech, 9 postings checked Nov 29, 2026",
+      "narration": "All nine ask for SQL and Python. The internship lists them as a plus. Senior roles expect much more."
+    },
+    {
+      "id": "location",
+      "type": "points",
+      "title": "Remote doesn't mean worldwide",
+      "items": [
+        {
+          "icon": "icon_globe_primary",
+          "text": "U.S. remote roles stay in the U.S."
+        },
+        {
+          "icon": "icon_route_corridor_primary",
+          "text": "Veeam's remote role: Romania only"
+        },
+        {
+          "icon": "icon_users_primary",
+          "text": "Airalo: UK, Spain or Germany"
+        },
+        {
+          "icon": "icon_badge_warning_accent",
+          "text": "Check work authorization first"
+        }
+      ],
+      "source": "Employer postings, Nov 29, 2026",
+      "narration": "Six are remote, but none are worldwide. Remote U.S. roles stay in the country. Veeam's role is Romania only. Airalo hires in the UK, Spain or Germany."
+    },
+    {
+      "id": "pay",
+      "type": "compare",
+      "title": "Read the pay basis first",
+      "left": {
+        "value": "$80-115K",
+        "label": "PENN Interactive, base salary",
+        "status": "observed"
+      },
+      "right": {
+        "value": "$114-190K",
+        "label": "Veeam Texas, total target comp",
+        "status": "observed"
+      },
+      "source": "Employer postings, Nov 29, 2026",
+      "narration": "Five list pay. Penn Interactive: 80 to 115 thousand dollars, base salary. Veeam in Texas: 114 to 190 thousand, bonus included."
+    },
+    {
+      "id": "plan",
+      "type": "timeline",
+      "title": "How to apply",
+      "steps": [
+        {
+          "label": "Eligible",
+          "text": "Pick roles you can legally take"
+        },
+        {
+          "label": "Evidence",
+          "text": "One solid portfolio project"
+        },
+        {
+          "label": "Apply",
+          "text": "On the employer's page, and track it"
+        }
+      ],
+      "source": "YNK Tech application guide",
+      "narration": "To apply: pick roles you're eligible for, bring one solid portfolio project, and apply on the employer's page."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "See all nine roles on ynk-techusa.com, and follow YNK Tech for more.",
+      "headline": "See all 9 roles",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ]
+}

@@ -12,99 +12,123 @@
     "end": 9.603
   },
   {
+    "scene": "context",
+    "text": "First, the backstory.",
+    "start": 10.183,
+    "end": 11.421
+  },
+  {
+    "scene": "context",
+    "text": "The Lobito Corridor is a rail and port route that links the Copperbelt, in Congo and Zambia, to the port of Lobito on Angola's Atlantic coast.",
+    "start": 11.601,
+    "end": 20.262
+  },
+  {
+    "scene": "context",
+    "text": "Other routes run east and south, to ports like Durban, Beira and Dar es Salaam.",
+    "start": 20.442,
+    "end": 25.029
+  },
+  {
+    "scene": "context",
+    "text": "Lobito promises a shorter path west.",
+    "start": 25.209,
+    "end": 27.342
+  },
+  {
     "scene": "history",
     "text": "The Benguela Railway first linked the Atlantic to the Copperbelt in 1931.",
-    "start": 10.183,
-    "end": 15.133
+    "start": 27.922,
+    "end": 32.871
   },
   {
     "scene": "history",
     "text": "Cargo peaked in 1973, then Angola's civil war wrecked the line.",
-    "start": 15.313,
-    "end": 19.899
+    "start": 33.051,
+    "end": 37.638
   },
   {
     "scene": "history",
     "text": "A new freight concession started in 2024.",
-    "start": 20.079,
-    "end": 23.279
+    "start": 37.818,
+    "end": 41.018
   },
   {
     "scene": "freight",
     "text": "Since then, freight jumped from 96,000 tonnes to 265,000.",
-    "start": 23.859,
-    "end": 28.979
+    "start": 41.598,
+    "end": 46.718
   },
   {
     "scene": "freight",
     "text": "The operator forecasts 400,000 this year.",
-    "start": 29.159,
-    "end": 31.89
+    "start": 46.898,
+    "end": 49.629
   },
   {
     "scene": "freight",
     "text": "That's still under 9 percent of the target.",
-    "start": 32.07,
-    "end": 34.118
+    "start": 49.809,
+    "end": 51.857
   },
   {
     "scene": "money",
     "text": "The bigger gap is money.",
-    "start": 34.698,
-    "end": 35.978
+    "start": 52.437,
+    "end": 53.717
   },
   {
     "scene": "money",
     "text": "Total investment is estimated at 6 to 8 billion dollars.",
-    "start": 36.158,
-    "end": 39.657
+    "start": 53.897,
+    "end": 57.395
   },
   {
     "scene": "money",
     "text": "Committed financing for the Angolan line?",
-    "start": 39.837,
-    "end": 42.013
+    "start": 57.575,
+    "end": 59.751
   },
   {
     "scene": "money",
     "text": "753 million.",
-    "start": 42.193,
-    "end": 43.814
+    "start": 59.931,
+    "end": 61.553
   },
   {
     "scene": "economy",
     "text": "Minerals make up about 95 percent of Congo's exports.",
-    "start": 44.394,
-    "end": 47.765
+    "start": 62.133,
+    "end": 65.503
   },
   {
     "scene": "economy",
     "text": "But it already refines a lot.",
-    "start": 47.945,
-    "end": 49.609
+    "start": 65.683,
+    "end": 67.347
   },
   {
     "scene": "economy",
     "text": "Refined copper output rose 18 percent in 2024.",
-    "start": 49.789,
-    "end": 54.119
+    "start": 67.527,
+    "end": 71.858
   },
   {
     "scene": "value",
     "text": "So cheaper freight alone won't build factories.",
-    "start": 54.699,
-    "end": 57.153
+    "start": 72.438,
+    "end": 74.891
   },
   {
     "scene": "value",
     "text": "The real test is local value: processing, logistics jobs, cold chains, power, and skills.",
-    "start": 57.333,
-    "end": 63.05
+    "start": 75.071,
+    "end": 80.789
   },
   {
     "scene": "cta",
     "text": "Read the full study on ynk-techusa.com, and follow YNK Tech for more.",
-    "start": 63.63,
-    "end": 68.323
+    "start": 81.369,
+    "end": 87.001
   }
 ]

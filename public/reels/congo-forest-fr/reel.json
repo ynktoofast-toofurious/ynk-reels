@@ -1,0 +1,121 @@
+{
+  "id": "congo-forest-fr",
+  "article": {
+    "title": "Intelligence forestière du Congo : relier les preuves, les financements et les résultats communautaires",
+    "url": "https://ynk-techusa.com/latest/congo-forest-intelligence",
+    "type": "analysis",
+    "date": "2026-11-12"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Forêts du bassin du Congo",
+      "title": "L'argent des forêts arrive. Est-ce que ça marche ?",
+      "highlight": "Est-ce que ça marche ?",
+      "icon": "icon_globe_primary",
+      "source": "",
+      "narration": "De grandes promesses sont faites pour protéger les forêts du bassin du Congo. Mais peut-on suivre une promesse jusqu'aux résultats ?"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Pourquoi le bassin du Congo compte",
+      "body": "L'une des plus grandes forêts tropicales du monde, sur six pays. Sa protection est désormais liée au financement climatique.",
+      "icon": "icon_globe_primary",
+      "facts": null,
+      "narration": "D'abord, le contexte. Le bassin du Congo est l'une des plus grandes forêts tropicales du monde, répartie sur six pays. Au sommet climatique de cette année, la COP31, le Congo a plaidé pour des paiements aux pays qui protègent leurs forêts. Quand l'argent suit les promesses, mesurer les vrais résultats devient essentiel.",
+      "source": ""
+    },
+    {
+      "id": "loss",
+      "type": "bars",
+      "title": "Perte de forêt primaire, bassin du Congo",
+      "unit": "% de forêt primaire perdue par an",
+      "bars": [
+        {
+          "label": "2023",
+          "value": 0.38,
+          "display": "0,38 %",
+          "status": "observed"
+        },
+        {
+          "label": "2024",
+          "value": 0.44,
+          "display": "0,44 %",
+          "status": "observed"
+        }
+      ],
+      "note": "Environ 780 000 hectares perdus en 2024",
+      "source": "WRI, févr. 2026",
+      "narration": "Dans le bassin du Congo, la perte de forêt primaire est passée de 0,38 pour cent en 2023 à 0,44 pour cent en 2024. Soit environ 780 000 hectares."
+    },
+    {
+      "id": "corridor",
+      "type": "stat",
+      "value": "540 000",
+      "label": "km² annoncés : Corridor vert Kivu-Kinshasa",
+      "icon": "icon_route_corridor_primary",
+      "evidence": "committed",
+      "secondary": null,
+      "source": "Présidence de la RDC, COP31",
+      "narration": "À la COP31, la RDC a présenté un Corridor vert de plus de 540 000 kilomètres carrés. C'est une superficie annoncée, pas une zone protégée vérifiée."
+    },
+    {
+      "id": "existing",
+      "type": "points",
+      "title": "Des outils déjà en place",
+      "items": [
+        {
+          "icon": "icon_magnifier_primary",
+          "text": "Alertes satellite de Global Nature Watch"
+        },
+        {
+          "icon": "icon_database_primary",
+          "text": "Suivi forestier national de la RDC"
+        },
+        {
+          "icon": "icon_bank_institution_primary",
+          "text": "Contrôle des financements par la CAFI"
+        }
+      ],
+      "source": "WRI ; FAO ; CAFI",
+      "narration": "Des outils solides existent déjà : les alertes satellite de Global Nature Watch, le suivi forestier national du Congo, et le contrôle des financements par la CAFI."
+    },
+    {
+      "id": "chain",
+      "type": "timeline",
+      "title": "Le chaînon manquant : une chaîne traçable",
+      "steps": [
+        {
+          "label": "Engagement",
+          "text": "Une promesse publique et nommée"
+        },
+        {
+          "label": "Financement",
+          "text": "Des fonds versés et datés"
+        },
+        {
+          "label": "Étape",
+          "text": "Des travaux réellement livrés"
+        },
+        {
+          "label": "Résultat",
+          "text": "Forêt et communautés, vérifiés"
+        }
+      ],
+      "source": "Analyse YNK Tech",
+      "narration": "Ce qui manque, c'est une chaîne traçable : d'un engagement nommé, à un financement daté, à une étape livrée, jusqu'à un résultat vérifié sur le terrain."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Lisez l'analyse complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus.",
+      "headline": "Lire l'analyse complète",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ],
+  "lang": "fr"
+}

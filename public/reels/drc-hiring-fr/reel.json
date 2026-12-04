@@ -1,0 +1,106 @@
+{
+  "id": "drc-hiring-fr",
+  "article": {
+    "title": "Qui recrute en RDC et quelles fonctions restent peu visibles ?",
+    "url": "https://ynk-techusa.com/latest/who-is-hiring-in-the-drc",
+    "type": "analysis",
+    "date": "2026-11-15"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "kicker": "Recrutement en RDC",
+      "title": "Qui recrute vraiment des talents tech en RDC ?",
+      "highlight": "des talents tech",
+      "icon": "icon_magnifier_primary",
+      "source": "",
+      "narration": "Qui recrute vraiment des talents tech au Congo ? Nous avons vérifié des offres d'emploi datées, à Kinshasa et ailleurs."
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "kicker": "LE CONTEXTE",
+      "title": "Le marché caché de Kinshasa",
+      "body": "En RDC, beaucoup de postes tech passent par les réseaux, les sous-traitants et les partenaires de projets : les annonces ne montrent qu'une partie.",
+      "icon": "icon_users_primary",
+      "facts": null,
+      "narration": "D'abord, un peu de contexte. Au Congo, beaucoup d'emplois tech n'apparaissent jamais sur un site d'annonces. Les grands employeurs recrutent via leurs réseaux, des sous-traitants et des partenaires de projets. Les annonces ne montrent donc qu'une partie du tableau. Mais les offres datées indiquent quelles compétences sont recherchées aujourd'hui.",
+      "source": ""
+    },
+    {
+      "id": "roles",
+      "type": "points",
+      "title": "Postes trouvés, novembre 2026",
+      "items": [
+        {
+          "icon": "icon_network_connect_primary",
+          "text": "Chef d'équipe SOC, Helios Towers"
+        },
+        {
+          "icon": "icon_lock_primary",
+          "text": "Spécialiste cyber GRC, Vodacom"
+        },
+        {
+          "icon": "icon_route_corridor_primary",
+          "text": "Planification logistique, PAM"
+        },
+        {
+          "icon": "icon_factory_primary",
+          "text": "Ingénieur électricien principal, WSP"
+        },
+        {
+          "icon": "icon_ai_chip_primary",
+          "text": "Postes logiciel et data, Kinshasa"
+        }
+      ],
+      "source": "Offres d'employeurs et de sites d'emploi, nov. 2026",
+      "narration": "Nous avons trouvé la sécurité opérationnelle chez Helios Towers, la conformité cyber chez Vodacom, la planification logistique au PAM, l'ingénierie électrique chez WSP, et des postes logiciel et data à Kinshasa."
+    },
+    {
+      "id": "caveats",
+      "type": "stat",
+      "value": "10",
+      "label": "postes vérifiés le 16 nov. 2026",
+      "icon": "icon_badge_check_primary",
+      "evidence": "observed",
+      "secondary": null,
+      "source": "Audit des offres YNK Tech",
+      "narration": "Cela fait 10 postes, vérifiés le 16 novembre. Mais plusieurs dépendent de financements de bailleurs, et certains visent des expatriés. Une offre est un signal de demande, pas la preuve d'une embauche."
+    },
+    {
+      "id": "protocol",
+      "type": "timeline",
+      "title": "Un audit reproductible",
+      "steps": [
+        {
+          "label": "Collecter",
+          "text": "Les offres chaque semaine"
+        },
+        {
+          "label": "Dédoublonner",
+          "text": "Par employeur, titre et lien"
+        },
+        {
+          "label": "Classer",
+          "text": "Compétences, salaire, résidence"
+        },
+        {
+          "label": "Suivre",
+          "text": "Quels postes restent ouverts"
+        }
+      ],
+      "source": "Audit des offres YNK Tech",
+      "narration": "La solution : un audit reproductible. Collecter les offres chaque semaine, retirer les doublons, classer les compétences et les règles de résidence, puis suivre quels postes se ferment."
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "narration": "Lisez l'analyse complète sur ynk-techusa.com, et suivez YNK Tech pour en savoir plus.",
+      "headline": "Lire l'analyse complète",
+      "url": "ynk-techusa.com",
+      "source": ""
+    }
+  ],
+  "lang": "fr"
+}

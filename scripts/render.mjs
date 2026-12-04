@@ -4,7 +4,7 @@
 //   npm run render -- lobito-corridor --no-drive     (don't copy to Google Drive)
 // Extra flags after the reel id are passed to `remotion render` (e.g. --concurrency=2).
 import { spawnSync } from "node:child_process";
-import { copyFileSync, existsSync, readFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Finished reels are copied here: the 06_Completed_Reels folder in Google Drive, synced by
@@ -46,10 +46,17 @@ if (!skipDrive) {
         "\nInstall Google Drive for desktop, or set YNK_COMPLETED_REELS_DIR (see README, 'Saving to Google Drive').",
     );
   } else {
-    const date = JSON.parse(readFileSync(join(folder, "reel.json"), "utf8")).article?.date || new Date().toISOString().slice(0, 10);
-    let name = `${date}_${reelId}.mp4`;
-    for (let v = 2; existsSync(join(driveDir, name)); v++) name = `${date}_${reelId}_v${v}.mp4`;
-    copyFileSync(join("out", `${reelId}.mp4`), join(driveDir, name));
-    console.log(`\nSaved to Google Drive: ${join(driveDir, name)}`);
+    // Organized as <Language>/<date>/, e.g. French/2026-11-24/2026-11-24_lobito-corridor_FR.mp4
+    const reel = JSON.parse(readFileSync(join(folder, "reel.json"), "utf8"));
+    const date = reel.article?.date || new Date().toISOString().slice(0, 10);
+    const lang = reel.lang || "en";
+    const base = reelId.replace(/-fr$/, "");
+    const dir = join(driveDir, lang === "fr" ? "French" : "English", date);
+    mkdirSync(dir, { recursive: true });
+    const stem = `${date}_${base}${lang === "fr" ? "_FR" : ""}`;
+    let name = `${stem}.mp4`;
+    for (let v = 2; existsSync(join(dir, name)); v++) name = `${stem}_v${v}.mp4`;
+    copyFileSync(join("out", `${reelId}.mp4`), join(dir, name));
+    console.log(`\nSaved to Google Drive: ${join(dir, name)}`);
   }
 }

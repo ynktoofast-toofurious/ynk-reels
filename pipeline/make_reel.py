@@ -2,7 +2,7 @@
 Used by the GitHub Actions workflow, and handy on your laptop too.
 
 Usage:
-    python pipeline/make_reel.py https://ynk-techusa.com/latest/<slug> [--reel <id>] [--voice chatterbox|kokoro|existing] [--sample voice_samples/voice_sample.wav] [--seconds 60]
+    python pipeline/make_reel.py https://ynk-techusa.com/latest/<slug> [--reel <id>] [--voice chatterbox|kokoro|existing] [--sample voice_samples/voice_sample.wav] [--seconds 80]
 
 --voice existing  keeps a narration file you already put in the reel folder (for example from the Colab notebook).
 Prints the reel id on the last line as  REEL_ID=<id>  (the workflow reads it).
@@ -37,7 +37,7 @@ def main() -> None:
     ap.add_argument("--reel")
     ap.add_argument("--voice", default="chatterbox", choices=["chatterbox", "kokoro", "existing"])
     ap.add_argument("--sample", default="voice_samples/voice_sample.wav", help="Voice sample for chatterbox")
-    ap.add_argument("--seconds", default="60")
+    ap.add_argument("--seconds", default="80")
     ap.add_argument("--whisper-model", default="small")
     args = ap.parse_args()
 

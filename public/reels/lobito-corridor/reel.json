@@ -18,6 +18,26 @@
       "source": ""
     },
     {
+      "id": "context",
+      "type": "context",
+      "kicker": "THE BACKSTORY",
+      "title": "What is the Lobito Corridor?",
+      "body": "A rail and port route linking the Copperbelt in Congo and Zambia to the port of Lobito, on Angola's Atlantic coast.",
+      "icon": "icon_route_corridor_primary",
+      "facts": [
+        {
+          "value": "1,300 km",
+          "label": "Angolan line, Lobito to Luau"
+        },
+        {
+          "value": "3",
+          "label": "countries: Angola, DRC, Zambia"
+        }
+      ],
+      "narration": "First, the backstory. The Lobito Corridor is a rail and port route that links the Copperbelt, in Congo and Zambia, to the port of Lobito on Angola's Atlantic coast. Other routes run east and south, to ports like Durban, Beira and Dar es Salaam. Lobito promises a shorter path west.",
+      "source": "EITI 2026; Payne Institute"
+    },
+    {
       "id": "history",
       "type": "timeline",
       "narration": "The Benguela Railway first linked the Atlantic to the Copperbelt in 1931. Cargo peaked in 1973, then Angola's civil war wrecked the line. A new freight concession started in 2024.",
